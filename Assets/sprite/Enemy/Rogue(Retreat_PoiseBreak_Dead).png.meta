@@ -1,0 +1,1361 @@
+fileFormatVersion: 2
+guid: 21d596519ecf2e749ae15d9e3e966d4e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8951557663939325362
+    second: Rogue(Retreat_PoiseBreak_Dead)_0
+  - first:
+      213: -3011785712628174816
+    second: Rogue(Retreat_PoiseBreak_Dead)_1
+  - first:
+      213: 5129532285314330087
+    second: Rogue(Retreat_PoiseBreak_Dead)_2
+  - first:
+      213: 1546413838668606680
+    second: Rogue(Retreat_PoiseBreak_Dead)_3
+  - first:
+      213: -1928622383702755455
+    second: Rogue(Retreat_PoiseBreak_Dead)_4
+  - first:
+      213: 6531763328472841927
+    second: Rogue(Retreat_PoiseBreak_Dead)_5
+  - first:
+      213: 7035527019515968911
+    second: Rogue(Retreat_PoiseBreak_Dead)_6
+  - first:
+      213: 7780664776533394536
+    second: Rogue(Retreat_PoiseBreak_Dead)_7
+  - first:
+      213: 3053561607092508860
+    second: Rogue(Retreat_PoiseBreak_Dead)_8
+  - first:
+      213: 6161626941030033820
+    second: Rogue(Retreat_PoiseBreak_Dead)_9
+  - first:
+      213: 6012019766233228148
+    second: Rogue(Retreat_PoiseBreak_Dead)_10
+  - first:
+      213: -4811978692775906628
+    second: Rogue(Retreat_PoiseBreak_Dead)_11
+  - first:
+      213: 2409394131733763469
+    second: Rogue(Retreat_PoiseBreak_Dead)_12
+  - first:
+      213: -3356653105619092402
+    second: Rogue(Retreat_PoiseBreak_Dead)_13
+  - first:
+      213: 4935514096606850568
+    second: Rogue(Retreat_PoiseBreak_Dead)_14
+  - first:
+      213: -3211977433891174719
+    second: Rogue(Retreat_PoiseBreak_Dead)_15
+  - first:
+      213: -2919479565741000356
+    second: Rogue(Retreat_PoiseBreak_Dead)_16
+  - first:
+      213: 5449749469042215611
+    second: Rogue(Retreat_PoiseBreak_Dead)_17
+  - first:
+      213: 5219776168998315334
+    second: Rogue(Retreat_PoiseBreak_Dead)_18
+  - first:
+      213: 9014863233578372265
+    second: Rogue(Retreat_PoiseBreak_Dead)_19
+  - first:
+      213: -7550954877633565296
+    second: Rogue(Retreat_PoiseBreak_Dead)_20
+  - first:
+      213: -6217011195214563653
+    second: Rogue(Retreat_PoiseBreak_Dead)_21
+  - first:
+      213: 4579436021159977706
+    second: Rogue(Retreat_PoiseBreak_Dead)_22
+  - first:
+      213: 9059653972929573865
+    second: Rogue(Retreat_PoiseBreak_Dead)_23
+  - first:
+      213: -6662141178418275919
+    second: Rogue(Retreat_PoiseBreak_Dead)_24
+  - first:
+      213: 6240968478247043094
+    second: Rogue(Retreat_PoiseBreak_Dead)_25
+  - first:
+      213: 1023193186240445478
+    second: Rogue(Retreat_PoiseBreak_Dead)_26
+  - first:
+      213: -1307099590300753385
+    second: Rogue(Retreat_PoiseBreak_Dead)_27
+  - first:
+      213: -6841133408540968180
+    second: Rogue(Retreat_PoiseBreak_Dead)_28
+  - first:
+      213: -2620332039351653293
+    second: Rogue(Retreat_PoiseBreak_Dead)_29
+  - first:
+      213: -1707432636471308189
+    second: Rogue(Retreat_PoiseBreak_Dead)_30
+  - first:
+      213: 2970004976439076058
+    second: Rogue(Retreat_PoiseBreak_Dead)_31
+  - first:
+      213: -5608529736872728106
+    second: Rogue(Retreat_PoiseBreak_Dead)_32
+  - first:
+      213: 7582616957993714876
+    second: Rogue(Retreat_PoiseBreak_Dead)_33
+  - first:
+      213: -4258868843622526570
+    second: Rogue(Retreat_PoiseBreak_Dead)_34
+  - first:
+      213: -608465046603345093
+    second: Rogue(Retreat_PoiseBreak_Dead)_35
+  - first:
+      213: 3179478794607814184
+    second: Rogue(Retreat_PoiseBreak_Dead)_36
+  - first:
+      213: 4603531357892247958
+    second: Rogue(Retreat_PoiseBreak_Dead)_37
+  - first:
+      213: -6880911625030951939
+    second: Rogue(Retreat_PoiseBreak_Dead)_38
+  - first:
+      213: -2117580821768693018
+    second: Rogue(Retreat_PoiseBreak_Dead)_39
+  - first:
+      213: 921251420878649195
+    second: Rogue(Retreat_PoiseBreak_Dead)_40
+  - first:
+      213: 7671468671573398130
+    second: Rogue(Retreat_PoiseBreak_Dead)_41
+  - first:
+      213: 3922951003459065087
+    second: Rogue(Retreat_PoiseBreak_Dead)_42
+  - first:
+      213: -2909261345338333341
+    second: Rogue(Retreat_PoiseBreak_Dead)_43
+  - first:
+      213: -1980266004803655428
+    second: Rogue(Retreat_PoiseBreak_Dead)_44
+  - first:
+      213: 5771526943721460444
+    second: Rogue(Retreat_PoiseBreak_Dead)_45
+  - first:
+      213: 2180042278030384543
+    second: Rogue(Retreat_PoiseBreak_Dead)_46
+  - first:
+      213: -5049994744171707931
+    second: Rogue(Retreat_PoiseBreak_Dead)_47
+  - first:
+      213: -4951257898645521056
+    second: Rogue(Retreat_PoiseBreak_Dead)_48
+  - first:
+      213: 8940899553587495924
+    second: Rogue(Retreat_PoiseBreak_Dead)_49
+  - first:
+      213: 1230882571471971088
+    second: Rogue(Retreat_PoiseBreak_Dead)_50
+  - first:
+      213: -1226038787364609035
+    second: Rogue(Retreat_PoiseBreak_Dead)_51
+  - first:
+      213: -4363509775038377652
+    second: Rogue(Retreat_PoiseBreak_Dead)_52
+  - first:
+      213: -8142378157693160253
+    second: Rogue(Retreat_PoiseBreak_Dead)_53
+  - first:
+      213: -7305887612938072174
+    second: Rogue(Retreat_PoiseBreak_Dead)_54
+  - first:
+      213: 1236177907448814595
+    second: Rogue(Retreat_PoiseBreak_Dead)_55
+  - first:
+      213: 6017475808643382648
+    second: Rogue(Retreat_PoiseBreak_Dead)_56
+  - first:
+      213: 1419472147211537078
+    second: Rogue(Retreat_PoiseBreak_Dead)_57
+  - first:
+      213: 602589995169100920
+    second: Rogue(Retreat_PoiseBreak_Dead)_58
+  - first:
+      213: 6595081637698861431
+    second: Rogue(Retreat_PoiseBreak_Dead)_59
+  - first:
+      213: 5596730919726754080
+    second: Rogue(Retreat_PoiseBreak_Dead)_60
+  - first:
+      213: 1620022008545861387
+    second: Rogue(Retreat_PoiseBreak_Dead)_61
+  - first:
+      213: -1601838655425861038
+    second: Rogue(Retreat_PoiseBreak_Dead)_62
+  - first:
+      213: -5290842753851750166
+    second: Rogue(Retreat_PoiseBreak_Dead)_63
+  - first:
+      213: 8803951058985310015
+    second: Rogue(Retreat_PoiseBreak_Dead)_64
+  - first:
+      213: 5502738520354157802
+    second: Rogue(Retreat_PoiseBreak_Dead)_65
+  - first:
+      213: 7333770436261866336
+    second: Rogue(Retreat_PoiseBreak_Dead)_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4298766bbda5c380800000000000000
+      internalID: -8951557663939325362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020733bf9dcf336d0800000000000000
+      internalID: -3011785712628174816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_2
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edee02af62cf2740800000000000000
+      internalID: 5129532285314330087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_3
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc27996137f57510800000000000000
+      internalID: 1546413838668606680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_4
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187b78909282c35e0800000000000000
+      internalID: -1928622383702755455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_5
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cefb86f32c75aa50800000000000000
+      internalID: 6531763328472841927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_6
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d79e56c8633a160800000000000000
+      internalID: 7035527019515968911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864caa9f3697afb60800000000000000
+      internalID: 7780664776533394536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_8
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8158a6a1e606a20800000000000000
+      internalID: 3053561607092508860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c996292ae0f728550800000000000000
+      internalID: 6161626941030033820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47365f4df1cfe6350800000000000000
+      internalID: 6012019766233228148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2f756bfda683db0800000000000000
+      internalID: -4811978692775906628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_12
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85d6e18233ef6120800000000000000
+      internalID: 2409394131733763469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cbc55e8c5ca61d0800000000000000
+      internalID: -3356653105619092402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e2f20ebe77e7440800000000000000
+      internalID: 4935514096606850568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6885aaa83cc63d0800000000000000
+      internalID: -3211977433891174719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_16
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59fef29dcceb77d0800000000000000
+      internalID: -2919479565741000356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_17
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba8221a44661ab40800000000000000
+      internalID: 5449749469042215611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_18
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645a13825ce507840800000000000000
+      internalID: 5219776168998315334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_19
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac0b20295a3b1d70800000000000000
+      internalID: 9014863233578372265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09de5a3ab8e953790800000000000000
+      internalID: -7550954877633565296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_21
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6fb90d14db8b9a0800000000000000
+      internalID: -6217011195214563653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_22
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae26ed06ccc6d8f30800000000000000
+      internalID: 4579436021159977706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_23
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e37c6cc94b5abd70800000000000000
+      internalID: 9059653972929573865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_24
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b950e055e15b83a0800000000000000
+      internalID: -6662141178418275919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_25
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6104350d3cf5c9650800000000000000
+      internalID: 6240968478247043094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_26
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c367228cc133e00800000000000000
+      internalID: 1023193186240445478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712a01219df3cdde0800000000000000
+      internalID: -1307099590300753385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_28
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bbbda29696f01a0800000000000000
+      internalID: -6841133408540968180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_29
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35caed0b4e5b2abd0800000000000000
+      internalID: -2620332039351653293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_30
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3601831401bfd48e0800000000000000
+      internalID: -1707432636471308189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_31
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad42bc15ac3973920800000000000000
+      internalID: 2970004976439076058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_32
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d96c796bef7a22b0800000000000000
+      internalID: -5608529736872728106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_33
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb48119e2fdda3960800000000000000
+      internalID: 7582616957993714876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69196e6e95575e4c0800000000000000
+      internalID: -4258868843622526570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_35
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3357fe834c4e87f0800000000000000
+      internalID: -608465046603345093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_36
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8266c7b3e17cf1c20800000000000000
+      internalID: 3179478794607814184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_37
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6910a83216703ef30800000000000000
+      internalID: 4603531357892247958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_38
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb9c2b65571280a0800000000000000
+      internalID: -6880911625030951939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_39
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea1c474677dc92e0800000000000000
+      internalID: -2117580821768693018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_40
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67bb4a4941f8cc00800000000000000
+      internalID: 921251420878649195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2729ba29c18867a60800000000000000
+      internalID: 7671468671573398130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rogue(Retreat_PoiseBreak_Dead)_42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff49078272f117630800000000000000
+      internalID: 3922951003459065087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 46d81a0553184884fa11c445bf02ea83
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":160.0,"y":160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Rogue(Retreat_PoiseBreak_Dead)_0: -8951557663939325362
+      Rogue(Retreat_PoiseBreak_Dead)_1: -3011785712628174816
+      Rogue(Retreat_PoiseBreak_Dead)_10: 6012019766233228148
+      Rogue(Retreat_PoiseBreak_Dead)_11: -4811978692775906628
+      Rogue(Retreat_PoiseBreak_Dead)_12: 2409394131733763469
+      Rogue(Retreat_PoiseBreak_Dead)_13: -3356653105619092402
+      Rogue(Retreat_PoiseBreak_Dead)_14: 4935514096606850568
+      Rogue(Retreat_PoiseBreak_Dead)_15: -3211977433891174719
+      Rogue(Retreat_PoiseBreak_Dead)_16: -2919479565741000356
+      Rogue(Retreat_PoiseBreak_Dead)_17: 5449749469042215611
+      Rogue(Retreat_PoiseBreak_Dead)_18: 5219776168998315334
+      Rogue(Retreat_PoiseBreak_Dead)_19: 9014863233578372265
+      Rogue(Retreat_PoiseBreak_Dead)_2: 5129532285314330087
+      Rogue(Retreat_PoiseBreak_Dead)_20: -7550954877633565296
+      Rogue(Retreat_PoiseBreak_Dead)_21: -6217011195214563653
+      Rogue(Retreat_PoiseBreak_Dead)_22: 4579436021159977706
+      Rogue(Retreat_PoiseBreak_Dead)_23: 9059653972929573865
+      Rogue(Retreat_PoiseBreak_Dead)_24: -6662141178418275919
+      Rogue(Retreat_PoiseBreak_Dead)_25: 6240968478247043094
+      Rogue(Retreat_PoiseBreak_Dead)_26: 1023193186240445478
+      Rogue(Retreat_PoiseBreak_Dead)_27: -1307099590300753385
+      Rogue(Retreat_PoiseBreak_Dead)_28: -6841133408540968180
+      Rogue(Retreat_PoiseBreak_Dead)_29: -2620332039351653293
+      Rogue(Retreat_PoiseBreak_Dead)_3: 1546413838668606680
+      Rogue(Retreat_PoiseBreak_Dead)_30: -1707432636471308189
+      Rogue(Retreat_PoiseBreak_Dead)_31: 2970004976439076058
+      Rogue(Retreat_PoiseBreak_Dead)_32: -5608529736872728106
+      Rogue(Retreat_PoiseBreak_Dead)_33: 7582616957993714876
+      Rogue(Retreat_PoiseBreak_Dead)_34: -4258868843622526570
+      Rogue(Retreat_PoiseBreak_Dead)_35: -608465046603345093
+      Rogue(Retreat_PoiseBreak_Dead)_36: 3179478794607814184
+      Rogue(Retreat_PoiseBreak_Dead)_37: 4603531357892247958
+      Rogue(Retreat_PoiseBreak_Dead)_38: -6880911625030951939
+      Rogue(Retreat_PoiseBreak_Dead)_39: -2117580821768693018
+      Rogue(Retreat_PoiseBreak_Dead)_4: -1928622383702755455
+      Rogue(Retreat_PoiseBreak_Dead)_40: 921251420878649195
+      Rogue(Retreat_PoiseBreak_Dead)_41: 7671468671573398130
+      Rogue(Retreat_PoiseBreak_Dead)_42: 3922951003459065087
+      Rogue(Retreat_PoiseBreak_Dead)_5: 6531763328472841927
+      Rogue(Retreat_PoiseBreak_Dead)_6: 7035527019515968911
+      Rogue(Retreat_PoiseBreak_Dead)_7: 7780664776533394536
+      Rogue(Retreat_PoiseBreak_Dead)_8: 3053561607092508860
+      Rogue(Retreat_PoiseBreak_Dead)_9: 6161626941030033820
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

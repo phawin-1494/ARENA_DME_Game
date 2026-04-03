@@ -1,0 +1,809 @@
+fileFormatVersion: 2
+guid: b044b0bd578e3a6429f279e09dc05dd1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6799881148658574468
+    second: GenericKnight(Projectile and Range)_0
+  - first:
+      213: -5642623724285267479
+    second: GenericKnight(Projectile and Range)_1
+  - first:
+      213: -6344353370480386380
+    second: GenericKnight(Projectile and Range)_2
+  - first:
+      213: -5812781552142843983
+    second: GenericKnight(Projectile and Range)_3
+  - first:
+      213: -3557349025426005293
+    second: GenericKnight(Projectile and Range)_4
+  - first:
+      213: 8997225683158753430
+    second: GenericKnight(Projectile and Range)_5
+  - first:
+      213: -5449893073081338896
+    second: GenericKnight(Projectile and Range)_6
+  - first:
+      213: -9028373470699979010
+    second: GenericKnight(Projectile and Range)_7
+  - first:
+      213: 2384341265902584493
+    second: GenericKnight(Projectile and Range)_8
+  - first:
+      213: -6956138323850572659
+    second: GenericKnight(Projectile and Range)_9
+  - first:
+      213: -7192120901109069883
+    second: GenericKnight(Projectile and Range)_10
+  - first:
+      213: -8560643686855946142
+    second: GenericKnight(Projectile and Range)_11
+  - first:
+      213: 1267580059762470527
+    second: GenericKnight(Projectile and Range)_12
+  - first:
+      213: 3210741043594743457
+    second: GenericKnight(Projectile and Range)_13
+  - first:
+      213: 3792907761428576414
+    second: GenericKnight(Projectile and Range)_14
+  - first:
+      213: -3731144434429531430
+    second: GenericKnight(Projectile and Range)_15
+  - first:
+      213: 6197145258638908954
+    second: GenericKnight(Projectile and Range)_16
+  - first:
+      213: 7037856119608780160
+    second: GenericKnight(Projectile and Range)_17
+  - first:
+      213: -5496358582773051558
+    second: GenericKnight(Projectile and Range)_18
+  - first:
+      213: -4027319997009040958
+    second: GenericKnight(Projectile and Range)_19
+  - first:
+      213: -4659043193681622850
+    second: GenericKnight(Projectile and Range)_20
+  - first:
+      213: -3587237687685644021
+    second: GenericKnight(Projectile and Range)_21
+  - first:
+      213: 5825575627664166022
+    second: GenericKnight(Projectile and Range)_22
+  - first:
+      213: 2782912038583474847
+    second: GenericKnight(Projectile and Range)_23
+  - first:
+      213: 8422866903693592797
+    second: GenericKnight(Projectile and Range)_24
+  - first:
+      213: -4647387126097701981
+    second: GenericKnight(Projectile and Range)_25
+  - first:
+      213: 4297443495705917629
+    second: GenericKnight(Projectile and Range)_26
+  - first:
+      213: 1832668385454721434
+    second: GenericKnight(Projectile and Range)_27
+  - first:
+      213: 3949766577198735762
+    second: GenericKnight(Projectile and Range)_28
+  - first:
+      213: 4044456402052622031
+    second: GenericKnight(Projectile and Range)_29
+  - first:
+      213: -3349310740118423983
+    second: GenericKnight(Projectile and Range)_30
+  - first:
+      213: -636440596655911180
+    second: GenericKnight(Projectile and Range)_31
+  - first:
+      213: 3506299564493357452
+    second: GenericKnight(Projectile and Range)_32
+  - first:
+      213: -1397178298286993168
+    second: GenericKnight(Projectile and Range)_33
+  - first:
+      213: 8513397784967539762
+    second: GenericKnight(Projectile and Range)_34
+  - first:
+      213: 7238228455736087695
+    second: GenericKnight(Projectile and Range)_35
+  - first:
+      213: 3490776140347036393
+    second: GenericKnight(Projectile and Range)_36
+  - first:
+      213: 2529857387423899359
+    second: GenericKnight(Projectile and Range)_37
+  - first:
+      213: 4795980450828208329
+    second: GenericKnight(Projectile and Range)_38
+  - first:
+      213: 4610961903328146632
+    second: GenericKnight(Projectile and Range)_39
+  - first:
+      213: -2572327410349250495
+    second: GenericKnight(Projectile and Range)_40
+  - first:
+      213: 1879312282172081059
+    second: GenericKnight(Projectile and Range)_41
+  - first:
+      213: -903974148675671770
+    second: GenericKnight(Projectile and Range)_42
+  - first:
+      213: 3996356739516854031
+    second: GenericKnight(Projectile and Range)_43
+  - first:
+      213: 587463242517108886
+    second: GenericKnight(Projectile and Range)_44
+  - first:
+      213: -6564558765848175602
+    second: GenericKnight(Projectile and Range)_45
+  - first:
+      213: 9008902218283516547
+    second: GenericKnight(Projectile and Range)_46
+  - first:
+      213: 5306033251607676866
+    second: GenericKnight(Projectile and Range)_47
+  - first:
+      213: 6963912198890418284
+    second: GenericKnight(Projectile and Range)_48
+  - first:
+      213: 2618125688660523954
+    second: GenericKnight(Projectile and Range)_49
+  - first:
+      213: -1159932883596158047
+    second: GenericKnight(Projectile and Range)_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 467
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b94536f18f1a1a0800000000000000
+      internalID: -6799881148658574468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_3
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bff49bc9f9d45fa0800000000000000
+      internalID: -5812781552142843983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_4
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2a665b8e1c1aec0800000000000000
+      internalID: -3557349025426005293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690e2b8e6119cdc70800000000000000
+      internalID: 8997225683158753430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3ff13ff171e54b0800000000000000
+      internalID: -5449893073081338896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_7
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efefd5ba926c4b280800000000000000
+      internalID: -9028373470699979010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_8
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2cd61afb1e61120800000000000000
+      internalID: 2384341265902584493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_9
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cc766bc05d67f90800000000000000
+      internalID: -6956138323850572659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c74bbb5524703c90800000000000000
+      internalID: -7192120901109069883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_11
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260d24c4ceb723980800000000000000
+      internalID: -8560643686855946142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_12
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ea2823959579110800000000000000
+      internalID: 1267580059762470527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_13
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae4b39c7f7de8c20800000000000000
+      internalID: 3210741043594743457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_14
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98b5c9638d13a430800000000000000
+      internalID: 3792907761428576414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adae624c7ef483cc0800000000000000
+      internalID: -3731144434429531430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_16
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e1ba267cea00650800000000000000
+      internalID: 6197145258638908954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_17
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08527954adc7ba160800000000000000
+      internalID: 7037856119608780160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_18
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f84ab6df209b3b0800000000000000
+      internalID: -5496358582773051558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_19
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9e275ecc51c18c0800000000000000
+      internalID: -4027319997009040958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8c76766e0c75fb0800000000000000
+      internalID: -4659043193681622850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_21
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b018a9c3452973ec0800000000000000
+      internalID: -3587237687685644021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight(Projectile and Range)_22
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c881b0b2a98d050800000000000000
+      internalID: 5825575627664166022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9750c0001d591224699eb3279b0da7cd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":110.0,"y":110.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GenericKnight(Projectile and Range)_0: -6799881148658574468
+      GenericKnight(Projectile and Range)_1: -5642623724285267479
+      GenericKnight(Projectile and Range)_10: -7192120901109069883
+      GenericKnight(Projectile and Range)_11: -8560643686855946142
+      GenericKnight(Projectile and Range)_12: 1267580059762470527
+      GenericKnight(Projectile and Range)_13: 3210741043594743457
+      GenericKnight(Projectile and Range)_14: 3792907761428576414
+      GenericKnight(Projectile and Range)_15: -3731144434429531430
+      GenericKnight(Projectile and Range)_16: 6197145258638908954
+      GenericKnight(Projectile and Range)_17: 7037856119608780160
+      GenericKnight(Projectile and Range)_18: -5496358582773051558
+      GenericKnight(Projectile and Range)_19: -4027319997009040958
+      GenericKnight(Projectile and Range)_2: -6344353370480386380
+      GenericKnight(Projectile and Range)_20: -4659043193681622850
+      GenericKnight(Projectile and Range)_21: -3587237687685644021
+      GenericKnight(Projectile and Range)_22: 5825575627664166022
+      GenericKnight(Projectile and Range)_3: -5812781552142843983
+      GenericKnight(Projectile and Range)_4: -3557349025426005293
+      GenericKnight(Projectile and Range)_5: 8997225683158753430
+      GenericKnight(Projectile and Range)_6: -5449893073081338896
+      GenericKnight(Projectile and Range)_7: -9028373470699979010
+      GenericKnight(Projectile and Range)_8: 2384341265902584493
+      GenericKnight(Projectile and Range)_9: -6956138323850572659
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

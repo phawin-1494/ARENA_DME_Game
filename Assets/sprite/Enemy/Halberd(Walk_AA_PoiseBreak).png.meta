@@ -1,0 +1,885 @@
+fileFormatVersion: 2
+guid: 847996f08b9b3ca4c957ebd3e09e1360
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5076498836670065772
+    second: Halberd(Walk_AA_PoiseBreak)_0
+  - first:
+      213: -7795625909615767272
+    second: Halberd(Walk_AA_PoiseBreak)_1
+  - first:
+      213: 2579727068887385293
+    second: Halberd(Walk_AA_PoiseBreak)_2
+  - first:
+      213: -6325868375644732629
+    second: Halberd(Walk_AA_PoiseBreak)_3
+  - first:
+      213: -8132410652496810301
+    second: Halberd(Walk_AA_PoiseBreak)_4
+  - first:
+      213: -2770837047295943545
+    second: Halberd(Walk_AA_PoiseBreak)_5
+  - first:
+      213: -4865734860412153516
+    second: Halberd(Walk_AA_PoiseBreak)_6
+  - first:
+      213: 861194516183425802
+    second: Halberd(Walk_AA_PoiseBreak)_7
+  - first:
+      213: 9155148179776160168
+    second: Halberd(Walk_AA_PoiseBreak)_8
+  - first:
+      213: -2196185221905091976
+    second: Halberd(Walk_AA_PoiseBreak)_9
+  - first:
+      213: 2494985244188362701
+    second: Halberd(Walk_AA_PoiseBreak)_10
+  - first:
+      213: 2299080019545478500
+    second: Halberd(Walk_AA_PoiseBreak)_11
+  - first:
+      213: 3025641651170139557
+    second: Halberd(Walk_AA_PoiseBreak)_12
+  - first:
+      213: 8747345955356962308
+    second: Halberd(Walk_AA_PoiseBreak)_13
+  - first:
+      213: 2773504350345526516
+    second: Halberd(Walk_AA_PoiseBreak)_14
+  - first:
+      213: -8313491176179526608
+    second: Halberd(Walk_AA_PoiseBreak)_15
+  - first:
+      213: -7481127153414724263
+    second: Halberd(Walk_AA_PoiseBreak)_16
+  - first:
+      213: 1686487855925838022
+    second: Halberd(Walk_AA_PoiseBreak)_17
+  - first:
+      213: 8875415696731497827
+    second: Halberd(Walk_AA_PoiseBreak)_18
+  - first:
+      213: 794572010716288601
+    second: Halberd(Walk_AA_PoiseBreak)_19
+  - first:
+      213: 374342874440562811
+    second: Halberd(Walk_AA_PoiseBreak)_20
+  - first:
+      213: -8279858414849820705
+    second: Halberd(Walk_AA_PoiseBreak)_21
+  - first:
+      213: -7472241083815006140
+    second: Halberd(Walk_AA_PoiseBreak)_22
+  - first:
+      213: -502380289883060133
+    second: Halberd(Walk_AA_PoiseBreak)_23
+  - first:
+      213: -8245819101553095228
+    second: Halberd(Walk_AA_PoiseBreak)_24
+  - first:
+      213: -3300760647431602303
+    second: Halberd(Walk_AA_PoiseBreak)_25
+  - first:
+      213: 5035876843155904288
+    second: Halberd(Walk_AA_PoiseBreak)_26
+  - first:
+      213: -2394809630130732010
+    second: Halberd(Walk_AA_PoiseBreak)_27
+  - first:
+      213: -8249598723242273299
+    second: Halberd(Walk_AA_PoiseBreak)_28
+  - first:
+      213: -6283255291337017461
+    second: Halberd(Walk_AA_PoiseBreak)_29
+  - first:
+      213: 8363519907999738399
+    second: Halberd(Walk_AA_PoiseBreak)_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493d8995437ac89b0800000000000000
+      internalID: -5076498836670065772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_1
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8115587c98f50d390800000000000000
+      internalID: -7795625909615767272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_2
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc40e76e9180dc320800000000000000
+      internalID: 2579727068887385293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_3
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2381dd6a300638a0800000000000000
+      internalID: -6325868375644732629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_4
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce2352599fd32f80800000000000000
+      internalID: -8132410652496810301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_5
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cde61d2620c89d0800000000000000
+      internalID: -2770837047295943545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45116e99cef697cb0800000000000000
+      internalID: -4865734860412153516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_7
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03a0a389d393fb00800000000000000
+      internalID: 861194516183425802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_8
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a14f9173ce9d0f70800000000000000
+      internalID: 9155148179776160168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_9
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87272633d259581e0800000000000000
+      internalID: -2196185221905091976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_10
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc740bf4cd7ff9220800000000000000
+      internalID: 2494985244188362701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_11
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465d433c819f7ef10800000000000000
+      internalID: 2299080019545478500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad5f9b1d0d3df920800000000000000
+      internalID: 3025641651170139557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_13
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e608c0dc0d46970800000000000000
+      internalID: 8747345955356962308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_14
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc785113877d7620800000000000000
+      internalID: 2773504350345526516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_15
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034997072db80ac80800000000000000
+      internalID: -8313491176179526608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_16
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955af2d9d72bd2890800000000000000
+      internalID: -7481127153414724263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_17
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0487205cb976710800000000000000
+      internalID: 1686487855925838022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3656b9d5d8fcb2b70800000000000000
+      internalID: 8875415696731497827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_19
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956563fa803e60b00800000000000000
+      internalID: 794572010716288601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_20
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b787a376cdee13500800000000000000
+      internalID: 374342874440562811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_21
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7f858e3a8081d80800000000000000
+      internalID: -8279858414849820705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_22
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440702be2544d4890800000000000000
+      internalID: -7472241083815006140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_23
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58cc5fb9cf2709f0800000000000000
+      internalID: -502380289883060133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd0cc12737f09d80800000000000000
+      internalID: -8245819101553095228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_25
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f3049eda75132d0800000000000000
+      internalID: -3300760647431602303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Walk_AA_PoiseBreak)_26
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0275ce0ce4703e540800000000000000
+      internalID: 5035876843155904288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 402b66239571e0c4db80f52fcf9d6931
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":220.0,"y":200.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Halberd(Walk_AA_PoiseBreak)_0: -5076498836670065772
+      Halberd(Walk_AA_PoiseBreak)_1: -7795625909615767272
+      Halberd(Walk_AA_PoiseBreak)_10: 2494985244188362701
+      Halberd(Walk_AA_PoiseBreak)_11: 2299080019545478500
+      Halberd(Walk_AA_PoiseBreak)_12: 3025641651170139557
+      Halberd(Walk_AA_PoiseBreak)_13: 8747345955356962308
+      Halberd(Walk_AA_PoiseBreak)_14: 2773504350345526516
+      Halberd(Walk_AA_PoiseBreak)_15: -8313491176179526608
+      Halberd(Walk_AA_PoiseBreak)_16: -7481127153414724263
+      Halberd(Walk_AA_PoiseBreak)_17: 1686487855925838022
+      Halberd(Walk_AA_PoiseBreak)_18: 8875415696731497827
+      Halberd(Walk_AA_PoiseBreak)_19: 794572010716288601
+      Halberd(Walk_AA_PoiseBreak)_2: 2579727068887385293
+      Halberd(Walk_AA_PoiseBreak)_20: 374342874440562811
+      Halberd(Walk_AA_PoiseBreak)_21: -8279858414849820705
+      Halberd(Walk_AA_PoiseBreak)_22: -7472241083815006140
+      Halberd(Walk_AA_PoiseBreak)_23: -502380289883060133
+      Halberd(Walk_AA_PoiseBreak)_24: -8245819101553095228
+      Halberd(Walk_AA_PoiseBreak)_25: -3300760647431602303
+      Halberd(Walk_AA_PoiseBreak)_26: 5035876843155904288
+      Halberd(Walk_AA_PoiseBreak)_3: -6325868375644732629
+      Halberd(Walk_AA_PoiseBreak)_4: -8132410652496810301
+      Halberd(Walk_AA_PoiseBreak)_5: -2770837047295943545
+      Halberd(Walk_AA_PoiseBreak)_6: -4865734860412153516
+      Halberd(Walk_AA_PoiseBreak)_7: 861194516183425802
+      Halberd(Walk_AA_PoiseBreak)_8: 9155148179776160168
+      Halberd(Walk_AA_PoiseBreak)_9: -2196185221905091976
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

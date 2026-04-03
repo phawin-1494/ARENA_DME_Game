@@ -1,0 +1,4556 @@
+fileFormatVersion: 2
+guid: c4dee1d46a9baea4f93ddf99734afb08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 888562643425164473
+    second: GenericKnight_2-Sheet_0
+  - first:
+      213: -2778514621782409104
+    second: GenericKnight_2-Sheet_1
+  - first:
+      213: 2611502033191524803
+    second: GenericKnight_2-Sheet_2
+  - first:
+      213: 2028876688570043396
+    second: GenericKnight_2-Sheet_3
+  - first:
+      213: -1008911823422607903
+    second: GenericKnight_2-Sheet_4
+  - first:
+      213: -3542290258152919325
+    second: GenericKnight_2-Sheet_5
+  - first:
+      213: -8844590222657482671
+    second: GenericKnight_2-Sheet_6
+  - first:
+      213: -8316925453723158710
+    second: GenericKnight_2-Sheet_7
+  - first:
+      213: 798877198901022938
+    second: GenericKnight_2-Sheet_8
+  - first:
+      213: 30551024189729115
+    second: GenericKnight_2-Sheet_9
+  - first:
+      213: -5084547044740104505
+    second: GenericKnight_2-Sheet_10
+  - first:
+      213: 609935952168388870
+    second: GenericKnight_2-Sheet_11
+  - first:
+      213: 1463620600436254181
+    second: GenericKnight_2-Sheet_12
+  - first:
+      213: -269978030703986612
+    second: GenericKnight_2-Sheet_13
+  - first:
+      213: -8129782018190000387
+    second: GenericKnight_2-Sheet_14
+  - first:
+      213: -6550539515562940782
+    second: GenericKnight_2-Sheet_15
+  - first:
+      213: 1593963614659195348
+    second: GenericKnight_2-Sheet_16
+  - first:
+      213: 809046285382802344
+    second: GenericKnight_2-Sheet_17
+  - first:
+      213: 5614766336769065236
+    second: GenericKnight_2-Sheet_18
+  - first:
+      213: 1910368918481735552
+    second: GenericKnight_2-Sheet_19
+  - first:
+      213: -8135228573648502767
+    second: GenericKnight_2-Sheet_20
+  - first:
+      213: -6342929564855078713
+    second: GenericKnight_2-Sheet_21
+  - first:
+      213: -5983506266970201377
+    second: GenericKnight_2-Sheet_22
+  - first:
+      213: -7514465619071508474
+    second: GenericKnight_2-Sheet_23
+  - first:
+      213: 1905621101817780092
+    second: GenericKnight_2-Sheet_24
+  - first:
+      213: 2615917427030220807
+    second: GenericKnight_2-Sheet_25
+  - first:
+      213: -517476907985180800
+    second: GenericKnight_2-Sheet_26
+  - first:
+      213: -9077043462761695422
+    second: GenericKnight_2-Sheet_27
+  - first:
+      213: -326810313002191318
+    second: GenericKnight_2-Sheet_28
+  - first:
+      213: -6951899317549071011
+    second: GenericKnight_2-Sheet_29
+  - first:
+      213: 7245512980117257115
+    second: GenericKnight_2-Sheet_30
+  - first:
+      213: -6655789069509343683
+    second: GenericKnight_2-Sheet_31
+  - first:
+      213: -6463077527985295618
+    second: GenericKnight_2-Sheet_32
+  - first:
+      213: -1184926186985655904
+    second: GenericKnight_2-Sheet_33
+  - first:
+      213: -2103879496903206665
+    second: GenericKnight_2-Sheet_34
+  - first:
+      213: 8383678180997838899
+    second: GenericKnight_2-Sheet_35
+  - first:
+      213: -7708096313605148339
+    second: GenericKnight_2-Sheet_36
+  - first:
+      213: -1827843269387335395
+    second: GenericKnight_2-Sheet_37
+  - first:
+      213: -2243163473518754287
+    second: GenericKnight_2-Sheet_38
+  - first:
+      213: -945832557631635484
+    second: GenericKnight_2-Sheet_39
+  - first:
+      213: 6695618975443032743
+    second: GenericKnight_2-Sheet_40
+  - first:
+      213: -1072605078086875010
+    second: GenericKnight_2-Sheet_41
+  - first:
+      213: -9016350850416179228
+    second: GenericKnight_2-Sheet_42
+  - first:
+      213: -4075042816640334037
+    second: GenericKnight_2-Sheet_43
+  - first:
+      213: -1777697393014473002
+    second: GenericKnight_2-Sheet_44
+  - first:
+      213: -3457138867700190538
+    second: GenericKnight_2-Sheet_45
+  - first:
+      213: -961448888978000735
+    second: GenericKnight_2-Sheet_46
+  - first:
+      213: 9111911301949678400
+    second: GenericKnight_2-Sheet_47
+  - first:
+      213: -2664675097311016968
+    second: GenericKnight_2-Sheet_48
+  - first:
+      213: 4062057443029791241
+    second: GenericKnight_2-Sheet_49
+  - first:
+      213: -2108602975058551836
+    second: GenericKnight_2-Sheet_50
+  - first:
+      213: 2530679518959118779
+    second: GenericKnight_2-Sheet_51
+  - first:
+      213: 258768109264846827
+    second: GenericKnight_2-Sheet_52
+  - first:
+      213: -2973271973578736487
+    second: GenericKnight_2-Sheet_53
+  - first:
+      213: 5607789002037526078
+    second: GenericKnight_2-Sheet_54
+  - first:
+      213: -7323882133807974251
+    second: GenericKnight_2-Sheet_55
+  - first:
+      213: 5538517941072598342
+    second: GenericKnight_2-Sheet_56
+  - first:
+      213: -323198923150633615
+    second: GenericKnight_2-Sheet_57
+  - first:
+      213: -6258754963969418979
+    second: GenericKnight_2-Sheet_58
+  - first:
+      213: -3770401265983103252
+    second: GenericKnight_2-Sheet_59
+  - first:
+      213: -1724033842095757649
+    second: GenericKnight_2-Sheet_60
+  - first:
+      213: -567820316554076145
+    second: GenericKnight_2-Sheet_61
+  - first:
+      213: 1144007714809167013
+    second: GenericKnight_2-Sheet_62
+  - first:
+      213: -2813253432133891330
+    second: GenericKnight_2-Sheet_63
+  - first:
+      213: 2617144859207773607
+    second: GenericKnight_2-Sheet_64
+  - first:
+      213: 5776271670638881083
+    second: GenericKnight_2-Sheet_65
+  - first:
+      213: 8901668657162956660
+    second: GenericKnight_2-Sheet_66
+  - first:
+      213: 548252171911882001
+    second: GenericKnight_2-Sheet_67
+  - first:
+      213: 6284575080813638323
+    second: GenericKnight_2-Sheet_68
+  - first:
+      213: -7352836055604515270
+    second: GenericKnight_2-Sheet_69
+  - first:
+      213: 6491265331294470395
+    second: GenericKnight_2-Sheet_70
+  - first:
+      213: 1435691289809491515
+    second: GenericKnight_2-Sheet_71
+  - first:
+      213: -6085686845801660502
+    second: GenericKnight_2-Sheet_72
+  - first:
+      213: -2087820523071679298
+    second: GenericKnight_2-Sheet_73
+  - first:
+      213: -81779358699447445
+    second: GenericKnight_2-Sheet_74
+  - first:
+      213: -6762772549753646688
+    second: GenericKnight_2-Sheet_75
+  - first:
+      213: 79409097097509793
+    second: GenericKnight_2-Sheet_76
+  - first:
+      213: -1857931233237209557
+    second: GenericKnight_2-Sheet_77
+  - first:
+      213: -3327333836636309199
+    second: GenericKnight_2-Sheet_78
+  - first:
+      213: -1459903052383397633
+    second: GenericKnight_2-Sheet_79
+  - first:
+      213: 5155050825395402392
+    second: GenericKnight_2-Sheet_80
+  - first:
+      213: -1733022080340399522
+    second: GenericKnight_2-Sheet_81
+  - first:
+      213: -1842119119178245759
+    second: GenericKnight_2-Sheet_82
+  - first:
+      213: -716999695933050847
+    second: GenericKnight_2-Sheet_83
+  - first:
+      213: 716561282515259140
+    second: GenericKnight_2-Sheet_84
+  - first:
+      213: -2990048874139473361
+    second: GenericKnight_2-Sheet_85
+  - first:
+      213: 1733080745260039633
+    second: GenericKnight_2-Sheet_86
+  - first:
+      213: -2899549388457664092
+    second: GenericKnight_2-Sheet_87
+  - first:
+      213: -4368753834016292502
+    second: GenericKnight_2-Sheet_88
+  - first:
+      213: 3528203268374364405
+    second: GenericKnight_2-Sheet_89
+  - first:
+      213: -5877399185037821099
+    second: GenericKnight_2-Sheet_90
+  - first:
+      213: -5990218734300760714
+    second: GenericKnight_2-Sheet_91
+  - first:
+      213: 1087863025060655476
+    second: GenericKnight_2-Sheet_92
+  - first:
+      213: 4813382182420371020
+    second: GenericKnight_2-Sheet_93
+  - first:
+      213: -2939225847247324732
+    second: GenericKnight_2-Sheet_94
+  - first:
+      213: -8661520377526506629
+    second: GenericKnight_2-Sheet_95
+  - first:
+      213: -4811953979250228990
+    second: GenericKnight_2-Sheet_96
+  - first:
+      213: 5573779617849792187
+    second: GenericKnight_2-Sheet_97
+  - first:
+      213: 835521036167371334
+    second: GenericKnight_2-Sheet_98
+  - first:
+      213: 144750606515689352
+    second: GenericKnight_2-Sheet_99
+  - first:
+      213: -2975859255185818199
+    second: GenericKnight_2-Sheet_100
+  - first:
+      213: -1950771427193920027
+    second: GenericKnight_2-Sheet_101
+  - first:
+      213: 7137107227830463091
+    second: GenericKnight_2-Sheet_102
+  - first:
+      213: -1554932291832187131
+    second: GenericKnight_2-Sheet_103
+  - first:
+      213: 1844775118922899342
+    second: GenericKnight_2-Sheet_104
+  - first:
+      213: 4002356871127980188
+    second: GenericKnight_2-Sheet_105
+  - first:
+      213: -6784425424965110512
+    second: GenericKnight_2-Sheet_106
+  - first:
+      213: 6483520171874350229
+    second: GenericKnight_2-Sheet_107
+  - first:
+      213: -7789738786812465074
+    second: GenericKnight_2-Sheet_108
+  - first:
+      213: 5983831402416518099
+    second: GenericKnight_2-Sheet_109
+  - first:
+      213: 1001950809069237082
+    second: GenericKnight_2-Sheet_110
+  - first:
+      213: -1954277218666304234
+    second: GenericKnight_2-Sheet_111
+  - first:
+      213: 6772663336097896370
+    second: GenericKnight_2-Sheet_112
+  - first:
+      213: 5579815180500306493
+    second: GenericKnight_2-Sheet_113
+  - first:
+      213: -6090824997572318273
+    second: GenericKnight_2-Sheet_114
+  - first:
+      213: 7286138625228699269
+    second: GenericKnight_2-Sheet_115
+  - first:
+      213: 2206862818363956935
+    second: GenericKnight_2-Sheet_116
+  - first:
+      213: 4304531578161906714
+    second: GenericKnight_2-Sheet_117
+  - first:
+      213: -8365798609772182497
+    second: GenericKnight_2-Sheet_118
+  - first:
+      213: -7748495959309278472
+    second: GenericKnight_2-Sheet_119
+  - first:
+      213: 3487312513000561250
+    second: GenericKnight_2-Sheet_120
+  - first:
+      213: 6484661931851311171
+    second: GenericKnight_2-Sheet_121
+  - first:
+      213: -6224237226125601890
+    second: GenericKnight_2-Sheet_122
+  - first:
+      213: 1776948244195097387
+    second: GenericKnight_2-Sheet_123
+  - first:
+      213: 8536187523232418646
+    second: GenericKnight_2-Sheet_124
+  - first:
+      213: -162954032892691098
+    second: GenericKnight_2-Sheet_125
+  - first:
+      213: 2128616703518604261
+    second: GenericKnight_2-Sheet_126
+  - first:
+      213: -688430105610416324
+    second: GenericKnight_2-Sheet_127
+  - first:
+      213: 1274558173843749143
+    second: GenericKnight_2-Sheet_128
+  - first:
+      213: -922962654987174780
+    second: GenericKnight_2-Sheet_129
+  - first:
+      213: 5195673072743348030
+    second: GenericKnight_2-Sheet_130
+  - first:
+      213: 385948058248601066
+    second: GenericKnight_2-Sheet_131
+  - first:
+      213: 4723073426257691481
+    second: GenericKnight_2-Sheet_132
+  - first:
+      213: -6086836725047336855
+    second: GenericKnight_2-Sheet_133
+  - first:
+      213: -6852231074163538252
+    second: GenericKnight_2-Sheet_134
+  - first:
+      213: -8461961142623882206
+    second: GenericKnight_2-Sheet_135
+  - first:
+      213: -2301987578927681009
+    second: GenericKnight_2-Sheet_136
+  - first:
+      213: -7657828314612124552
+    second: GenericKnight_2-Sheet_137
+  - first:
+      213: -7714965031670840645
+    second: GenericKnight_2-Sheet_138
+  - first:
+      213: 6898355190156397851
+    second: GenericKnight_2-Sheet_139
+  - first:
+      213: 8554834910436442374
+    second: GenericKnight_2-Sheet_140
+  - first:
+      213: 5606692233928586461
+    second: GenericKnight_2-Sheet_141
+  - first:
+      213: -8787098287839965465
+    second: GenericKnight_2-Sheet_142
+  - first:
+      213: -7169629628829807029
+    second: GenericKnight_2-Sheet_143
+  - first:
+      213: -722094774233743400
+    second: GenericKnight_2-Sheet_144
+  - first:
+      213: -9115340037340628562
+    second: GenericKnight_2-Sheet_145
+  - first:
+      213: 2507238558650191124
+    second: GenericKnight_2-Sheet_146
+  - first:
+      213: -5272868402843948367
+    second: GenericKnight_2-Sheet_147
+  - first:
+      213: 4677179234958826084
+    second: GenericKnight_2-Sheet_148
+  - first:
+      213: -8595217324213165464
+    second: GenericKnight_2-Sheet_149
+  - first:
+      213: 8100922591032009160
+    second: GenericKnight_2-Sheet_150
+  - first:
+      213: -2358428028894339554
+    second: GenericKnight_2-Sheet_151
+  - first:
+      213: 782891191652817275
+    second: GenericKnight_2-Sheet_152
+  - first:
+      213: 7018592164363167529
+    second: GenericKnight_2-Sheet_153
+  - first:
+      213: 6706034852729545020
+    second: GenericKnight_2-Sheet_154
+  - first:
+      213: -7225891656292692368
+    second: GenericKnight_2-Sheet_155
+  - first:
+      213: 5362344354441471779
+    second: GenericKnight_2-Sheet_156
+  - first:
+      213: 5338965551579747615
+    second: GenericKnight_2-Sheet_157
+  - first:
+      213: -2685416971369937157
+    second: GenericKnight_2-Sheet_158
+  - first:
+      213: 1612901636894554484
+    second: GenericKnight_2-Sheet_159
+  - first:
+      213: -5523773803777597174
+    second: GenericKnight_2-Sheet_160
+  - first:
+      213: 7517588924500988188
+    second: GenericKnight_2-Sheet_161
+  - first:
+      213: 6009710292275678774
+    second: GenericKnight_2-Sheet_162
+  - first:
+      213: -6097367257018241410
+    second: GenericKnight_2-Sheet_163
+  - first:
+      213: -7326338448019761517
+    second: GenericKnight_2-Sheet_164
+  - first:
+      213: -8717627025357949657
+    second: GenericKnight_2-Sheet_165
+  - first:
+      213: 3607140915715888972
+    second: GenericKnight_2-Sheet_166
+  - first:
+      213: 6128076584973844998
+    second: GenericKnight_2-Sheet_167
+  - first:
+      213: 535699312402325770
+    second: GenericKnight_2-Sheet_168
+  - first:
+      213: -3507373032406993793
+    second: GenericKnight_2-Sheet_169
+  - first:
+      213: 1634987982027877020
+    second: GenericKnight_2-Sheet_170
+  - first:
+      213: 5419770310164766311
+    second: GenericKnight_2-Sheet_171
+  - first:
+      213: -360239529122734019
+    second: GenericKnight_2-Sheet_172
+  - first:
+      213: 7610202762905665624
+    second: GenericKnight_2-Sheet_173
+  - first:
+      213: 7440760488183538796
+    second: GenericKnight_2-Sheet_174
+  - first:
+      213: -6392887270941906910
+    second: GenericKnight_2-Sheet_175
+  - first:
+      213: -993611842808811807
+    second: GenericKnight_2-Sheet_176
+  - first:
+      213: 4397472774857341957
+    second: GenericKnight_2-Sheet_177
+  - first:
+      213: 4016331393580209488
+    second: GenericKnight_2-Sheet_178
+  - first:
+      213: 7031478812773117297
+    second: GenericKnight_2-Sheet_179
+  - first:
+      213: 3056092625361862641
+    second: GenericKnight_2-Sheet_180
+  - first:
+      213: 1745415423362602228
+    second: GenericKnight_2-Sheet_181
+  - first:
+      213: -1234148583671088618
+    second: GenericKnight_2-Sheet_182
+  - first:
+      213: 1650527402332906033
+    second: GenericKnight_2-Sheet_183
+  - first:
+      213: -5417494920082961316
+    second: GenericKnight_2-Sheet_184
+  - first:
+      213: -4444750488154299057
+    second: GenericKnight_2-Sheet_185
+  - first:
+      213: 3285941350157030163
+    second: GenericKnight_2-Sheet_186
+  - first:
+      213: -4466210299227255399
+    second: GenericKnight_2-Sheet_187
+  - first:
+      213: -1246097070970551063
+    second: GenericKnight_2-Sheet_188
+  - first:
+      213: -1315719781785903687
+    second: GenericKnight_2-Sheet_189
+  - first:
+      213: -3473060417700378183
+    second: GenericKnight_2-Sheet_190
+  - first:
+      213: 5989284874054497833
+    second: GenericKnight_2-Sheet_191
+  - first:
+      213: 5609918995865707508
+    second: GenericKnight_2-Sheet_192
+  - first:
+      213: 6002027171224989808
+    second: GenericKnight_2-Sheet_193
+  - first:
+      213: -1055560389385870875
+    second: GenericKnight_2-Sheet_194
+  - first:
+      213: 9047286239648336594
+    second: GenericKnight_2-Sheet_195
+  - first:
+      213: 2071216393597126675
+    second: GenericKnight_2-Sheet_196
+  - first:
+      213: -5888976660397892117
+    second: GenericKnight_2-Sheet_197
+  - first:
+      213: 8904280261758834094
+    second: GenericKnight_2-Sheet_198
+  - first:
+      213: -3376074689889931761
+    second: GenericKnight_2-Sheet_199
+  - first:
+      213: -6994410111011233960
+    second: GenericKnight_2-Sheet_200
+  - first:
+      213: 2363065306954687918
+    second: GenericKnight_2-Sheet_201
+  - first:
+      213: -6828904237494331556
+    second: GenericKnight_2-Sheet_202
+  - first:
+      213: 2644742196275426850
+    second: GenericKnight_2-Sheet_203
+  - first:
+      213: 6612629289876564907
+    second: GenericKnight_2-Sheet_204
+  - first:
+      213: -3658784617356121867
+    second: GenericKnight_2-Sheet_205
+  - first:
+      213: 7971951102691631126
+    second: GenericKnight_2-Sheet_206
+  - first:
+      213: -531314091707351017
+    second: GenericKnight_2-Sheet_207
+  - first:
+      213: -57928640003110996
+    second: GenericKnight_2-Sheet_208
+  - first:
+      213: 8043173523646535417
+    second: GenericKnight_2-Sheet_209
+  - first:
+      213: -859035150175308162
+    second: GenericKnight_2-Sheet_210
+  - first:
+      213: -6424143952641565692
+    second: GenericKnight_2-Sheet_211
+  - first:
+      213: -2000498747851086851
+    second: GenericKnight_2-Sheet_212
+  - first:
+      213: -7870971280362586983
+    second: GenericKnight_2-Sheet_213
+  - first:
+      213: 7020679832873239505
+    second: GenericKnight_2-Sheet_214
+  - first:
+      213: -3677814565166000893
+    second: GenericKnight_2-Sheet_215
+  - first:
+      213: 5851576078214138217
+    second: GenericKnight_2-Sheet_216
+  - first:
+      213: -4638477407845711433
+    second: GenericKnight_2-Sheet_217
+  - first:
+      213: -4504017969014701175
+    second: GenericKnight_2-Sheet_218
+  - first:
+      213: 2681394883098307792
+    second: GenericKnight_2-Sheet_219
+  - first:
+      213: -7204209458041425725
+    second: GenericKnight_2-Sheet_220
+  - first:
+      213: -6680303187269533942
+    second: GenericKnight_2-Sheet_221
+  - first:
+      213: 5382659314528078963
+    second: GenericKnight_2-Sheet_222
+  - first:
+      213: -5591382705673519821
+    second: GenericKnight_2-Sheet_223
+  - first:
+      213: 6455617085469616848
+    second: GenericKnight_2-Sheet_224
+  - first:
+      213: -3044420005669308399
+    second: GenericKnight_2-Sheet_225
+  - first:
+      213: 8642633875710126165
+    second: GenericKnight_2-Sheet_226
+  - first:
+      213: -3559124198479495480
+    second: GenericKnight_2-Sheet_227
+  - first:
+      213: 1382663499204418617
+    second: GenericKnight_2-Sheet_228
+  - first:
+      213: -6758391833182442560
+    second: GenericKnight_2-Sheet_229
+  - first:
+      213: 4473543542395494905
+    second: GenericKnight_2-Sheet_230
+  - first:
+      213: -7745859488963451611
+    second: GenericKnight_2-Sheet_231
+  - first:
+      213: -1346606904675214004
+    second: GenericKnight_2-Sheet_232
+  - first:
+      213: -3220956342348175536
+    second: GenericKnight_2-Sheet_233
+  - first:
+      213: -1702757712442210081
+    second: GenericKnight_2-Sheet_234
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcf902340fc45c00800000000000000
+      internalID: 888562643425164473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0704e653cabb079d0800000000000000
+      internalID: -2778514621782409104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9579a434bed3420800000000000000
+      internalID: 2611502033191524803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cc94b4994082c10800000000000000
+      internalID: 2028876688570043396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed2433ca00aff1f0800000000000000
+      internalID: -1008911823422607903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eee77f27c147dec0800000000000000
+      internalID: -3542290258152919325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1509b9a9d04b14580800000000000000
+      internalID: -8844590222657482671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a473d636d58549c80800000000000000
+      internalID: -8316925453723158710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad097ab649e261b00800000000000000
+      internalID: 798877198901022938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b596a50aef98c6000800000000000000
+      internalID: 30551024189729115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cef082e66f0079b0800000000000000
+      internalID: -5084547044740104505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6098cb4548de67800800000000000000
+      internalID: 609935952168388870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e562f67e23df4410800000000000000
+      internalID: 1463620600436254181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48bab65968d04cf0800000000000000
+      internalID: -269978030703986612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe3d60f3563d2f80800000000000000
+      internalID: -8129782018190000387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29626bf440fc715a0800000000000000
+      internalID: -6550539515562940782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1b8ac5675ee1610800000000000000
+      internalID: 1593963614659195348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab571f5f4f4a3b00800000000000000
+      internalID: 809046285382802344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41101f72c38abed40800000000000000
+      internalID: 5614766336769065236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f0d08e86ef28a10800000000000000
+      internalID: 1910368918481735552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110c21de6bcd91f80800000000000000
+      internalID: -8135228573648502767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c07d73ca2369f7a0800000000000000
+      internalID: -6342929564855078713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2eaed80c056fca0800000000000000
+      internalID: -5983506266970201377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 770
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6006b52355147b790800000000000000
+      internalID: -7514465619071508474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c775652bb40227a10800000000000000
+      internalID: 1905621101817780092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700e3e74a0b9d4420800000000000000
+      internalID: 2615917427030220807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08763107e7d81d8f0800000000000000
+      internalID: -517476907985180800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247be47101dd70280800000000000000
+      internalID: -9077043462761695422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26f19870cfe67bf0800000000000000
+      internalID: -326810313002191318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5505374764e58f90800000000000000
+      internalID: -6951899317549071011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bfe53caab3d8460800000000000000
+      internalID: 7245512980117257115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36c7fbea13e1a3a0800000000000000
+      internalID: -6655789069509343683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe60ac2b398e46a0800000000000000
+      internalID: -6463077527985295618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a179a339eb4e8fe0800000000000000
+      internalID: -1184926186985655904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f85bd09eb48dc2e0800000000000000
+      internalID: -2103879496903206665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338b19113eec85470800000000000000
+      internalID: 8383678180997838899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d413115fd37570590800000000000000
+      internalID: -7708096313605148339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1944171b3232a6e0800000000000000
+      internalID: -1827843269387335395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11688c3a4beaed0e0800000000000000
+      internalID: -2243163473518754287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4effd51dc4abfd2f0800000000000000
+      internalID: -945832557631635484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa95a6bbfd9bec50800000000000000
+      internalID: 6695618975443032743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e780a584d575d11f0800000000000000
+      internalID: -1072605078086875010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e707a61cac7fd280800000000000000
+      internalID: -9016350850416179228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2745a5162a8277c0800000000000000
+      internalID: -4075042816640334037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6defb33c3a95457e0800000000000000
+      internalID: -1777697393014473002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2b88b3486c500d0800000000000000
+      internalID: -3457138867700190538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4b5c6545f38a2f0800000000000000
+      internalID: -961448888978000735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 660
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043e3995d03047e70800000000000000
+      internalID: 9111911301949678400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f782f6fd1c250bd0800000000000000
+      internalID: -2664675097311016968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902b50509b35f5830800000000000000
+      internalID: 4062057443029791241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb9d4b14ccbcb2e0800000000000000
+      internalID: -2108602975058551836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb92ae74d97ce1320800000000000000
+      internalID: 2530679518959118779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef3eef6934579300800000000000000
+      internalID: 258768109264846827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cf632a4e0dcb6d0800000000000000
+      internalID: -2973271973578736487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_54
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ef9c1d26ed2dd40800000000000000
+      internalID: 5607789002037526078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_55
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598bb8db0085c5a90800000000000000
+      internalID: -7323882133807974251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_56
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64592cb19b4ccdc40800000000000000
+      internalID: 5538517941072598342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_57
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17551d1ba44c38bf0800000000000000
+      internalID: -323198923150633615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_58
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19d364458f6429a0800000000000000
+      internalID: -6258754963969418979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceed4686608dcabc0800000000000000
+      internalID: -3770401265983103252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_60
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6612dda500318e0800000000000000
+      internalID: -1724033842095757649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_61
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f006b873e62be18f0800000000000000
+      internalID: -567820316554076145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acb18594f450ef00800000000000000
+      internalID: 1144007714809167013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efac282a8e055f8d0800000000000000
+      internalID: -2813253432133891330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ada1da1267f15420800000000000000
+      internalID: 2617144859207773607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39259efa70792050800000000000000
+      internalID: 5776271670638881083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f2d6a0b74198b70800000000000000
+      internalID: 8901668657162956660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_67
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115e4221278cb9700800000000000000
+      internalID: 548252171911882001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_68
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b23b282dbb473750800000000000000
+      internalID: 6284575080813638323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_69
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e220e709a75f990800000000000000
+      internalID: -7352836055604515270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_70
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf08d963d6b951a50800000000000000
+      internalID: 6491265331294470395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_71
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3697381f999ce310800000000000000
+      internalID: 1435691289809491515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf79bd9e0c4b8ba0800000000000000
+      internalID: -6085686845801660502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_73
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4da87cb429603e0800000000000000
+      internalID: -2087820523071679298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_74
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b92c64b167ddef0800000000000000
+      internalID: -81779358699447445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_75
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1db2b523ec522a0800000000000000
+      internalID: -6762772549753646688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_76
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab7e60372e1a1100800000000000000
+      internalID: 79409097097509793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_77
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2eeac9136d4736e0800000000000000
+      internalID: -1857931233237209557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_78
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139b72a218fe2d1d0800000000000000
+      internalID: -3327333836636309199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_79
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8dd24a8e16dbbe0800000000000000
+      internalID: -1459903052383397633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_80
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896f6ceb96b6a8740800000000000000
+      internalID: 5155050825395402392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_81
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ae661999113f7e0800000000000000
+      internalID: -1733022080340399522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189dc6bcb6a7f66e0800000000000000
+      internalID: -1842119119178245759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_83
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120f8db4394bc06f0800000000000000
+      internalID: -716999695933050847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_84
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fce10a0bcb1f900800000000000000
+      internalID: 716561282515259140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_85
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a2cd314663186d0800000000000000
+      internalID: -2990048874139473361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_86
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd3b4c61c32d0810800000000000000
+      internalID: 1733080745260039633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_87
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1a744913bb2c7d0800000000000000
+      internalID: -2899549388457664092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_88
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61455cd8811f53c0800000000000000
+      internalID: -4368753834016292502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_89
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f083daed22b6f030800000000000000
+      internalID: 3528203268374364405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_90
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b76acb4984f6ea0800000000000000
+      internalID: -5877399185037821099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_91
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675fc177cc77edca0800000000000000
+      internalID: -5990218734300760714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_92
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471b50558add81f00800000000000000
+      internalID: 1087863025060655476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_93
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c465c5fa7919cc240800000000000000
+      internalID: 4813382182420371020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_94
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c93d242aa5c537d0800000000000000
+      internalID: -2939225847247324732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_95
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ba9ba7b191cc780800000000000000
+      internalID: -8661520377526506629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2014347c951883db0800000000000000
+      internalID: -4811953979250228990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_97
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6df32080b0a5d40800000000000000
+      internalID: 5573779617849792187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_98
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a5f13a4fd589b00800000000000000
+      internalID: 835521036167371334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_99
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887d362e8e1420200800000000000000
+      internalID: 144750606515689352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_100
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad371136cf93b6d0800000000000000
+      internalID: -2975859255185818199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_101
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5ef1cf8b77de4e0800000000000000
+      internalID: -1950771427193920027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_102
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a25bea5391c0360800000000000000
+      internalID: 7137107227830463091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_103
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507fe87a155cb6ae0800000000000000
+      internalID: -1554932291832187131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_104
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fd0e55235f99910800000000000000
+      internalID: 1844775118922899342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_105
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c985def6e5a3b8730800000000000000
+      internalID: 4002356871127980188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_106
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01573db7501e8d1a0800000000000000
+      internalID: -6784425424965110512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_107
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59476a2ce371af950800000000000000
+      internalID: 6483520171874350229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_108
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40f5fe58d945e390800000000000000
+      internalID: -7789738786812465074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_109
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d33dd0f4f6da0350800000000000000
+      internalID: 5983831402416518099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_110
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53bcf8c3f4a7ed00800000000000000
+      internalID: 1001950809069237082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_111
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61da1cc493301e4e0800000000000000
+      internalID: -1954277218666304234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_112
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b75d6bcb655dfd50800000000000000
+      internalID: 6772663336097896370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_113
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a8d02f75c7f6d40800000000000000
+      internalID: 5579815180500306493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_114
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbe1ae6fea097ba0800000000000000
+      internalID: -6090824997572318273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_115
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586720dd9709d1560800000000000000
+      internalID: 7286138625228699269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_116
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ced9947a0a50ae10800000000000000
+      internalID: 2206862818363956935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_117
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14cac8f9a4ccbb30800000000000000
+      internalID: 4304531578161906714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_118
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1482120d76b6eb80800000000000000
+      internalID: -8365798609772182497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_119
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f222d17affc77490800000000000000
+      internalID: -7748495959309278472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_120
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a5c26014c656030800000000000000
+      internalID: 3487312513000561250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_121
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348ee787ba52ef950800000000000000
+      internalID: 6484661931851311171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_122
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93550368311f99a0800000000000000
+      internalID: -6224237226125601890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_123
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bb08f630df8a810800000000000000
+      internalID: 1776948244195097387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_124
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bc3626351a67670800000000000000
+      internalID: 8536187523232418646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_125
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66db6b2ab221dbdf0800000000000000
+      internalID: -162954032892691098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_126
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb703c2d9d5a8d10800000000000000
+      internalID: 2128616703518604261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_127
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f086667743276f0800000000000000
+      internalID: -688430105610416324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_128
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719f68df7e320b110800000000000000
+      internalID: 1274558173843749143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_129
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48cb988fa5af033f0800000000000000
+      internalID: -922962654987174780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_130
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37fdedb12dba1840800000000000000
+      internalID: 5195673072743348030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_131
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedd8a1d6b92b5500800000000000000
+      internalID: 385948058248601066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_132
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9534d2cd14abb8140800000000000000
+      internalID: 4723073426257691481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_133
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96060cd7f36378ba0800000000000000
+      internalID: -6086836725047336855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_134
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6c699842cf7e0a0800000000000000
+      internalID: -6852231074163538252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_135
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224beb69c23119a80800000000000000
+      internalID: -8461961142623882206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_136
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0277a05e72bd00e0800000000000000
+      internalID: -2301987578927681009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_137
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874bd9488bde9b590800000000000000
+      internalID: -7657828314612124552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_138
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb203b8ed20fee490800000000000000
+      internalID: -7714965031670840645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_139
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d8eb31f71ebbf50800000000000000
+      internalID: 6898355190156397851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_140
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601ccac8601e8b670800000000000000
+      internalID: 8554834910436442374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_141
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4314891e8fecd40800000000000000
+      internalID: 5606692233928586461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_142
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee0bdac9a4fd0680800000000000000
+      internalID: -8787098287839965465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_143
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ecb72c6db508c90800000000000000
+      internalID: -7169629628829807029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_144
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfb1afe0aa9af5f0800000000000000
+      internalID: -722094774233743400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_145
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea97a6bf78ecf7180800000000000000
+      internalID: -9115340037340628562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_146
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dc1876f208bc220800000000000000
+      internalID: 2507238558650191124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_147
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baea1ddf1203d6b0800000000000000
+      internalID: -5272868402843948367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_148
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46add82cbbda8e040800000000000000
+      internalID: 4677179234958826084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_149
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862adfe0267a7b880800000000000000
+      internalID: -8595217324213165464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_150
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1666f0d224c6070800000000000000
+      internalID: 8100922591032009160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_151
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e9d65043e254fd0800000000000000
+      internalID: -2358428028894339554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_152
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b799f3014636dda00800000000000000
+      internalID: 782891191652817275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_153
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927e43c236c076160800000000000000
+      internalID: 7018592164363167529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_154
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3165502b2f901d50800000000000000
+      internalID: 6706034852729545020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_155
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e0731b2d978bb90800000000000000
+      internalID: -7225891656292692368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_156
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3272ec987cfda6a40800000000000000
+      internalID: 5362344354441471779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_157
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1555f1d1e0d71a40800000000000000
+      internalID: 5338965551579747615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_158
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf680b31e7b7bbad0800000000000000
+      internalID: -2685416971369937157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight_2-Sheet_159
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479feb44e7d226610800000000000000
+      internalID: 1612901636894554484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a29983d3b65d8844dbba844b711cc0b4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":110.0,"y":110.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GenericKnight_2-Sheet_0: 888562643425164473
+      GenericKnight_2-Sheet_1: -2778514621782409104
+      GenericKnight_2-Sheet_10: -5084547044740104505
+      GenericKnight_2-Sheet_100: -2975859255185818199
+      GenericKnight_2-Sheet_101: -1950771427193920027
+      GenericKnight_2-Sheet_102: 7137107227830463091
+      GenericKnight_2-Sheet_103: -1554932291832187131
+      GenericKnight_2-Sheet_104: 1844775118922899342
+      GenericKnight_2-Sheet_105: 4002356871127980188
+      GenericKnight_2-Sheet_106: -6784425424965110512
+      GenericKnight_2-Sheet_107: 6483520171874350229
+      GenericKnight_2-Sheet_108: -7789738786812465074
+      GenericKnight_2-Sheet_109: 5983831402416518099
+      GenericKnight_2-Sheet_11: 609935952168388870
+      GenericKnight_2-Sheet_110: 1001950809069237082
+      GenericKnight_2-Sheet_111: -1954277218666304234
+      GenericKnight_2-Sheet_112: 6772663336097896370
+      GenericKnight_2-Sheet_113: 5579815180500306493
+      GenericKnight_2-Sheet_114: -6090824997572318273
+      GenericKnight_2-Sheet_115: 7286138625228699269
+      GenericKnight_2-Sheet_116: 2206862818363956935
+      GenericKnight_2-Sheet_117: 4304531578161906714
+      GenericKnight_2-Sheet_118: -8365798609772182497
+      GenericKnight_2-Sheet_119: -7748495959309278472
+      GenericKnight_2-Sheet_12: 1463620600436254181
+      GenericKnight_2-Sheet_120: 3487312513000561250
+      GenericKnight_2-Sheet_121: 6484661931851311171
+      GenericKnight_2-Sheet_122: -6224237226125601890
+      GenericKnight_2-Sheet_123: 1776948244195097387
+      GenericKnight_2-Sheet_124: 8536187523232418646
+      GenericKnight_2-Sheet_125: -162954032892691098
+      GenericKnight_2-Sheet_126: 2128616703518604261
+      GenericKnight_2-Sheet_127: -688430105610416324
+      GenericKnight_2-Sheet_128: 1274558173843749143
+      GenericKnight_2-Sheet_129: -922962654987174780
+      GenericKnight_2-Sheet_13: -269978030703986612
+      GenericKnight_2-Sheet_130: 5195673072743348030
+      GenericKnight_2-Sheet_131: 385948058248601066
+      GenericKnight_2-Sheet_132: 4723073426257691481
+      GenericKnight_2-Sheet_133: -6086836725047336855
+      GenericKnight_2-Sheet_134: -6852231074163538252
+      GenericKnight_2-Sheet_135: -8461961142623882206
+      GenericKnight_2-Sheet_136: -2301987578927681009
+      GenericKnight_2-Sheet_137: -7657828314612124552
+      GenericKnight_2-Sheet_138: -7714965031670840645
+      GenericKnight_2-Sheet_139: 6898355190156397851
+      GenericKnight_2-Sheet_14: -8129782018190000387
+      GenericKnight_2-Sheet_140: 8554834910436442374
+      GenericKnight_2-Sheet_141: 5606692233928586461
+      GenericKnight_2-Sheet_142: -8787098287839965465
+      GenericKnight_2-Sheet_143: -7169629628829807029
+      GenericKnight_2-Sheet_144: -722094774233743400
+      GenericKnight_2-Sheet_145: -9115340037340628562
+      GenericKnight_2-Sheet_146: 2507238558650191124
+      GenericKnight_2-Sheet_147: -5272868402843948367
+      GenericKnight_2-Sheet_148: 4677179234958826084
+      GenericKnight_2-Sheet_149: -8595217324213165464
+      GenericKnight_2-Sheet_15: -6550539515562940782
+      GenericKnight_2-Sheet_150: 8100922591032009160
+      GenericKnight_2-Sheet_151: -2358428028894339554
+      GenericKnight_2-Sheet_152: 782891191652817275
+      GenericKnight_2-Sheet_153: 7018592164363167529
+      GenericKnight_2-Sheet_154: 6706034852729545020
+      GenericKnight_2-Sheet_155: -7225891656292692368
+      GenericKnight_2-Sheet_156: 5362344354441471779
+      GenericKnight_2-Sheet_157: 5338965551579747615
+      GenericKnight_2-Sheet_158: -2685416971369937157
+      GenericKnight_2-Sheet_159: 1612901636894554484
+      GenericKnight_2-Sheet_16: 1593963614659195348
+      GenericKnight_2-Sheet_17: 809046285382802344
+      GenericKnight_2-Sheet_18: 5614766336769065236
+      GenericKnight_2-Sheet_19: 1910368918481735552
+      GenericKnight_2-Sheet_2: 2611502033191524803
+      GenericKnight_2-Sheet_20: -8135228573648502767
+      GenericKnight_2-Sheet_21: -6342929564855078713
+      GenericKnight_2-Sheet_22: -5983506266970201377
+      GenericKnight_2-Sheet_23: -7514465619071508474
+      GenericKnight_2-Sheet_24: 1905621101817780092
+      GenericKnight_2-Sheet_25: 2615917427030220807
+      GenericKnight_2-Sheet_26: -517476907985180800
+      GenericKnight_2-Sheet_27: -9077043462761695422
+      GenericKnight_2-Sheet_28: -326810313002191318
+      GenericKnight_2-Sheet_29: -6951899317549071011
+      GenericKnight_2-Sheet_3: 2028876688570043396
+      GenericKnight_2-Sheet_30: 7245512980117257115
+      GenericKnight_2-Sheet_31: -6655789069509343683
+      GenericKnight_2-Sheet_32: -6463077527985295618
+      GenericKnight_2-Sheet_33: -1184926186985655904
+      GenericKnight_2-Sheet_34: -2103879496903206665
+      GenericKnight_2-Sheet_35: 8383678180997838899
+      GenericKnight_2-Sheet_36: -7708096313605148339
+      GenericKnight_2-Sheet_37: -1827843269387335395
+      GenericKnight_2-Sheet_38: -2243163473518754287
+      GenericKnight_2-Sheet_39: -945832557631635484
+      GenericKnight_2-Sheet_4: -1008911823422607903
+      GenericKnight_2-Sheet_40: 6695618975443032743
+      GenericKnight_2-Sheet_41: -1072605078086875010
+      GenericKnight_2-Sheet_42: -9016350850416179228
+      GenericKnight_2-Sheet_43: -4075042816640334037
+      GenericKnight_2-Sheet_44: -1777697393014473002
+      GenericKnight_2-Sheet_45: -3457138867700190538
+      GenericKnight_2-Sheet_46: -961448888978000735
+      GenericKnight_2-Sheet_47: 9111911301949678400
+      GenericKnight_2-Sheet_48: -2664675097311016968
+      GenericKnight_2-Sheet_49: 4062057443029791241
+      GenericKnight_2-Sheet_5: -3542290258152919325
+      GenericKnight_2-Sheet_50: -2108602975058551836
+      GenericKnight_2-Sheet_51: 2530679518959118779
+      GenericKnight_2-Sheet_52: 258768109264846827
+      GenericKnight_2-Sheet_53: -2973271973578736487
+      GenericKnight_2-Sheet_54: 5607789002037526078
+      GenericKnight_2-Sheet_55: -7323882133807974251
+      GenericKnight_2-Sheet_56: 5538517941072598342
+      GenericKnight_2-Sheet_57: -323198923150633615
+      GenericKnight_2-Sheet_58: -6258754963969418979
+      GenericKnight_2-Sheet_59: -3770401265983103252
+      GenericKnight_2-Sheet_6: -8844590222657482671
+      GenericKnight_2-Sheet_60: -1724033842095757649
+      GenericKnight_2-Sheet_61: -567820316554076145
+      GenericKnight_2-Sheet_62: 1144007714809167013
+      GenericKnight_2-Sheet_63: -2813253432133891330
+      GenericKnight_2-Sheet_64: 2617144859207773607
+      GenericKnight_2-Sheet_65: 5776271670638881083
+      GenericKnight_2-Sheet_66: 8901668657162956660
+      GenericKnight_2-Sheet_67: 548252171911882001
+      GenericKnight_2-Sheet_68: 6284575080813638323
+      GenericKnight_2-Sheet_69: -7352836055604515270
+      GenericKnight_2-Sheet_7: -8316925453723158710
+      GenericKnight_2-Sheet_70: 6491265331294470395
+      GenericKnight_2-Sheet_71: 1435691289809491515
+      GenericKnight_2-Sheet_72: -6085686845801660502
+      GenericKnight_2-Sheet_73: -2087820523071679298
+      GenericKnight_2-Sheet_74: -81779358699447445
+      GenericKnight_2-Sheet_75: -6762772549753646688
+      GenericKnight_2-Sheet_76: 79409097097509793
+      GenericKnight_2-Sheet_77: -1857931233237209557
+      GenericKnight_2-Sheet_78: -3327333836636309199
+      GenericKnight_2-Sheet_79: -1459903052383397633
+      GenericKnight_2-Sheet_8: 798877198901022938
+      GenericKnight_2-Sheet_80: 5155050825395402392
+      GenericKnight_2-Sheet_81: -1733022080340399522
+      GenericKnight_2-Sheet_82: -1842119119178245759
+      GenericKnight_2-Sheet_83: -716999695933050847
+      GenericKnight_2-Sheet_84: 716561282515259140
+      GenericKnight_2-Sheet_85: -2990048874139473361
+      GenericKnight_2-Sheet_86: 1733080745260039633
+      GenericKnight_2-Sheet_87: -2899549388457664092
+      GenericKnight_2-Sheet_88: -4368753834016292502
+      GenericKnight_2-Sheet_89: 3528203268374364405
+      GenericKnight_2-Sheet_9: 30551024189729115
+      GenericKnight_2-Sheet_90: -5877399185037821099
+      GenericKnight_2-Sheet_91: -5990218734300760714
+      GenericKnight_2-Sheet_92: 1087863025060655476
+      GenericKnight_2-Sheet_93: 4813382182420371020
+      GenericKnight_2-Sheet_94: -2939225847247324732
+      GenericKnight_2-Sheet_95: -8661520377526506629
+      GenericKnight_2-Sheet_96: -4811953979250228990
+      GenericKnight_2-Sheet_97: 5573779617849792187
+      GenericKnight_2-Sheet_98: 835521036167371334
+      GenericKnight_2-Sheet_99: 144750606515689352
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

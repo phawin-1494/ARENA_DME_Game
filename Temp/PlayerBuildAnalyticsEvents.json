@@ -1,0 +1,224 @@
+{
+  "player_build_data": [
+    {
+      "type": "playerBuildTimingData",
+      "msg": {
+        "build_event_id": "a86ebc9085c7ca7419bc06c6147eb3df",
+        "build_player": 149424,
+        "preprocess_player": 420,
+        "produce_player_script_assemblies": 29509,
+        "build_scripts_dlls": 91,
+        "writing_asset_files": 49294,
+        "postprocess_built_player": 62995,
+        "node_summary_table": [
+          {
+            "name": "Csc",
+            "duration": 238
+          },
+          {
+            "name": "Csc",
+            "duration": 3153
+          },
+          {
+            "name": "Csc",
+            "duration": 1509
+          },
+          {
+            "name": "Csc",
+            "duration": 844
+          },
+          {
+            "name": "Csc",
+            "duration": 638
+          },
+          {
+            "name": "Csc",
+            "duration": 1089
+          },
+          {
+            "name": "Csc",
+            "duration": 1002
+          },
+          {
+            "name": "Csc",
+            "duration": 347
+          },
+          {
+            "name": "Csc",
+            "duration": 2153
+          },
+          {
+            "name": "Csc",
+            "duration": 569
+          },
+          {
+            "name": "Csc",
+            "duration": 568
+          },
+          {
+            "name": "Csc",
+            "duration": 956
+          },
+          {
+            "name": "Csc",
+            "duration": 847
+          },
+          {
+            "name": "Csc",
+            "duration": 2420
+          },
+          {
+            "name": "Csc",
+            "duration": 583
+          },
+          {
+            "name": "Csc",
+            "duration": 731
+          },
+          {
+            "name": "Csc",
+            "duration": 4005
+          },
+          {
+            "name": "Csc",
+            "duration": 1737
+          },
+          {
+            "name": "Csc",
+            "duration": 1778
+          },
+          {
+            "name": "Csc",
+            "duration": 350
+          },
+          {
+            "name": "Csc",
+            "duration": 1100
+          },
+          {
+            "name": "Csc",
+            "duration": 465
+          },
+          {
+            "name": "Csc",
+            "duration": 610
+          },
+          {
+            "name": "Csc",
+            "duration": 898
+          },
+          {
+            "name": "Csc",
+            "duration": 548
+          },
+          {
+            "name": "Csc",
+            "duration": 488
+          },
+          {
+            "name": "Csc",
+            "duration": 1204
+          },
+          {
+            "name": "Csc",
+            "duration": 201
+          },
+          {
+            "name": "Csc",
+            "duration": 697
+          },
+          {
+            "name": "Csc",
+            "duration": 981
+          },
+          {
+            "name": "Csc",
+            "duration": 607
+          },
+          {
+            "name": "Csc",
+            "duration": 1261
+          },
+          {
+            "name": "Csc",
+            "duration": 2514
+          },
+          {
+            "name": "Csc",
+            "duration": 1722
+          },
+          {
+            "name": "Csc",
+            "duration": 330
+          },
+          {
+            "name": "Csc",
+            "duration": 938
+          },
+          {
+            "name": "Csc",
+            "duration": 1492
+          },
+          {
+            "name": "Csc",
+            "duration": 437
+          },
+          {
+            "name": "Csc",
+            "duration": 636
+          },
+          {
+            "name": "Csc",
+            "duration": 2605
+          },
+          {
+            "name": "Csc",
+            "duration": 501
+          },
+          {
+            "name": "Csc",
+            "duration": 1327
+          },
+          {
+            "name": "Csc",
+            "duration": 513
+          },
+          {
+            "name": "Csc",
+            "duration": 899
+          },
+          {
+            "name": "Csc",
+            "duration": 1245
+          },
+          {
+            "name": "Csc",
+            "duration": 481
+          },
+          {
+            "name": "Csc",
+            "duration": 238
+          },
+          {
+            "name": "Csc",
+            "duration": 238
+          },
+          {
+            "name": "UnityLinker.exe",
+            "duration": 399
+          }
+        ]
+      },
+      "version": 1
+    },
+    {
+      "type": "unityLinkerData",
+      "msg": {
+        "build_event_id": "a86ebc9085c7ca7419bc06c6147eb3df",
+        "node_executed": true,
+        "option_rule_set": "Copy"
+      },
+      "version": 1
+    }
+  ]
+}

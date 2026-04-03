@@ -1,0 +1,863 @@
+fileFormatVersion: 2
+guid: c2962d8e663612148940ad4c105dc375
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4155324816048381338
+    second: Halberd(Charge_Dead_Alert)_0
+  - first:
+      213: 5719004725138397957
+    second: Halberd(Charge_Dead_Alert)_1
+  - first:
+      213: 2911315099042823291
+    second: Halberd(Charge_Dead_Alert)_2
+  - first:
+      213: 7892024074597312516
+    second: Halberd(Charge_Dead_Alert)_3
+  - first:
+      213: -6423226940222635921
+    second: Halberd(Charge_Dead_Alert)_4
+  - first:
+      213: -8997547467071135220
+    second: Halberd(Charge_Dead_Alert)_5
+  - first:
+      213: -5881859138287103032
+    second: Halberd(Charge_Dead_Alert)_6
+  - first:
+      213: 7740301411315830924
+    second: Halberd(Charge_Dead_Alert)_7
+  - first:
+      213: 1803342685495033465
+    second: Halberd(Charge_Dead_Alert)_8
+  - first:
+      213: -5708145506990699467
+    second: Halberd(Charge_Dead_Alert)_9
+  - first:
+      213: -1669557940464787520
+    second: Halberd(Charge_Dead_Alert)_10
+  - first:
+      213: -5281958470508558890
+    second: Halberd(Charge_Dead_Alert)_11
+  - first:
+      213: -7707216954566072140
+    second: Halberd(Charge_Dead_Alert)_12
+  - first:
+      213: 782989103146137171
+    second: Halberd(Charge_Dead_Alert)_13
+  - first:
+      213: 2892096918488552195
+    second: Halberd(Charge_Dead_Alert)_14
+  - first:
+      213: 449420959650920215
+    second: Halberd(Charge_Dead_Alert)_15
+  - first:
+      213: 1449122511248874893
+    second: Halberd(Charge_Dead_Alert)_16
+  - first:
+      213: 3927475793629610296
+    second: Halberd(Charge_Dead_Alert)_17
+  - first:
+      213: -4259316572316093537
+    second: Halberd(Charge_Dead_Alert)_18
+  - first:
+      213: -1967999714505774183
+    second: Halberd(Charge_Dead_Alert)_19
+  - first:
+      213: 6395282961578014194
+    second: Halberd(Charge_Dead_Alert)_20
+  - first:
+      213: 1876730455490584
+    second: Halberd(Charge_Dead_Alert)_21
+  - first:
+      213: 4351724536156509244
+    second: Halberd(Charge_Dead_Alert)_22
+  - first:
+      213: 4141437564787971815
+    second: Halberd(Charge_Dead_Alert)_23
+  - first:
+      213: -6408067916333004041
+    second: Halberd(Charge_Dead_Alert)_24
+  - first:
+      213: -7112712785905243306
+    second: Halberd(Charge_Dead_Alert)_25
+  - first:
+      213: -4474815407525056785
+    second: Halberd(Charge_Dead_Alert)_26
+  - first:
+      213: -7846333852119031568
+    second: Halberd(Charge_Dead_Alert)_27
+  - first:
+      213: -5626553033629629819
+    second: Halberd(Charge_Dead_Alert)_28
+  - first:
+      213: 4506378653136915315
+    second: Halberd(Charge_Dead_Alert)_29
+  - first:
+      213: 5643541164213294713
+    second: Halberd(Charge_Dead_Alert)_30
+  - first:
+      213: 413140433931037011
+    second: Halberd(Charge_Dead_Alert)_31
+  - first:
+      213: 6761949326427326941
+    second: Halberd(Charge_Dead_Alert)_32
+  - first:
+      213: -6701066784286162439
+    second: Halberd(Charge_Dead_Alert)_33
+  - first:
+      213: 8162820154882018226
+    second: Halberd(Charge_Dead_Alert)_34
+  - first:
+      213: 1783520147897500600
+    second: Halberd(Charge_Dead_Alert)_35
+  - first:
+      213: 3070572841745590549
+    second: Halberd(Charge_Dead_Alert)_36
+  - first:
+      213: 7202880138682477406
+    second: Halberd(Charge_Dead_Alert)_37
+  - first:
+      213: 9106197190501401846
+    second: Halberd(Charge_Dead_Alert)_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662221d78125556c0800000000000000
+      internalID: -4155324816048381338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_1
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b97a63f7cfd5f40800000000000000
+      internalID: 5719004725138397957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_2
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cbda368a1176820800000000000000
+      internalID: 2911315099042823291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_3
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4082435051a168d60800000000000000
+      internalID: 7892024074597312516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_4
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 800
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f608f4c212d1cd6a0800000000000000
+      internalID: -6423226940222635921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02628fef3a422380800000000000000
+      internalID: -8997547467071135220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_6
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c31383f6407f5ea0800000000000000
+      internalID: -5881859138287103032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_7
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c805febaf131b6b60800000000000000
+      internalID: 7740301411315830924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_8
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97efa313e92c60910800000000000000
+      internalID: 1803342685495033465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_9
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 600
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cc39987e798c0b0800000000000000
+      internalID: -5708145506990699467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfd9aa16e984d8e0800000000000000
+      internalID: -1669557940464787520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_11
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5c8fe81c6b2b6b0800000000000000
+      internalID: -5281958470508558890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_12
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8a830b3077a0590800000000000000
+      internalID: -7707216954566072140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_13
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356f60cd07cbdda00800000000000000
+      internalID: 782989103146137171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_14
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 400
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303138a03dac22820800000000000000
+      internalID: 2892096918488552195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717bb9e4bf9ac3600800000000000000
+      internalID: 449420959650920215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_16
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8dd2070f315c1410800000000000000
+      internalID: 1449122511248874893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_17
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8310d37fc62318630800000000000000
+      internalID: 3927475793629610296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_18
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f933a21f42ed3e4c0800000000000000
+      internalID: -4259316572316093537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_19
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 200
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b20d2cfa240b4e0800000000000000
+      internalID: -1967999714505774183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f537fa48fb90c850800000000000000
+      internalID: 6395282961578014194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_21
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810832c50eaa60000800000000000000
+      internalID: 1876730455490584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_22
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34d5f1c86e646c30800000000000000
+      internalID: 4351724536156509244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_23
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 0
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e655acd587597930800000000000000
+      internalID: 4141437564787971815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halberd(Charge_Dead_Alert)_24
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 220
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fac4667e28f117a0800000000000000
+      internalID: -6408067916333004041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1cdebf1ec3e9f3b41bda5883cc2786cb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":220.0,"y":200.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Halberd(Charge_Dead_Alert)_0: -4155324816048381338
+      Halberd(Charge_Dead_Alert)_1: 5719004725138397957
+      Halberd(Charge_Dead_Alert)_10: -1669557940464787520
+      Halberd(Charge_Dead_Alert)_11: -5281958470508558890
+      Halberd(Charge_Dead_Alert)_12: -7707216954566072140
+      Halberd(Charge_Dead_Alert)_13: 782989103146137171
+      Halberd(Charge_Dead_Alert)_14: 2892096918488552195
+      Halberd(Charge_Dead_Alert)_15: 449420959650920215
+      Halberd(Charge_Dead_Alert)_16: 1449122511248874893
+      Halberd(Charge_Dead_Alert)_17: 3927475793629610296
+      Halberd(Charge_Dead_Alert)_18: -4259316572316093537
+      Halberd(Charge_Dead_Alert)_19: -1967999714505774183
+      Halberd(Charge_Dead_Alert)_2: 2911315099042823291
+      Halberd(Charge_Dead_Alert)_20: 6395282961578014194
+      Halberd(Charge_Dead_Alert)_21: 1876730455490584
+      Halberd(Charge_Dead_Alert)_22: 4351724536156509244
+      Halberd(Charge_Dead_Alert)_23: 4141437564787971815
+      Halberd(Charge_Dead_Alert)_24: -6408067916333004041
+      Halberd(Charge_Dead_Alert)_3: 7892024074597312516
+      Halberd(Charge_Dead_Alert)_4: -6423226940222635921
+      Halberd(Charge_Dead_Alert)_5: -8997547467071135220
+      Halberd(Charge_Dead_Alert)_6: -5881859138287103032
+      Halberd(Charge_Dead_Alert)_7: 7740301411315830924
+      Halberd(Charge_Dead_Alert)_8: 1803342685495033465
+      Halberd(Charge_Dead_Alert)_9: -5708145506990699467
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2029 @@
+fileFormatVersion: 2
+guid: 02eecc9d560ae6a478c7788428322eaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3497360643110797274
+    second: Phalanx_0
+  - first:
+      213: 5385185019170072183
+    second: Phalanx_1
+  - first:
+      213: -1835120269424323779
+    second: Phalanx_2
+  - first:
+      213: -8052745809545462276
+    second: Phalanx_3
+  - first:
+      213: -6405806362698293116
+    second: Phalanx_4
+  - first:
+      213: -7219762117641754576
+    second: Phalanx_5
+  - first:
+      213: 2321614373948564250
+    second: Phalanx_6
+  - first:
+      213: -5323868263997093034
+    second: Phalanx_7
+  - first:
+      213: -1628758514534474359
+    second: Phalanx_8
+  - first:
+      213: -6366414554783211562
+    second: Phalanx_9
+  - first:
+      213: -7035618660833717775
+    second: Phalanx_10
+  - first:
+      213: -7596701315092090060
+    second: Phalanx_11
+  - first:
+      213: -2652656455378932562
+    second: Phalanx_12
+  - first:
+      213: 2772364982759905262
+    second: Phalanx_13
+  - first:
+      213: 949736758802720296
+    second: Phalanx_14
+  - first:
+      213: -5671322268551941995
+    second: Phalanx_15
+  - first:
+      213: 3138012501158043585
+    second: Phalanx_16
+  - first:
+      213: -5602923390536293404
+    second: Phalanx_17
+  - first:
+      213: -1268234763670713967
+    second: Phalanx_18
+  - first:
+      213: -1235530913785317533
+    second: Phalanx_19
+  - first:
+      213: 1769082755361541991
+    second: Phalanx_20
+  - first:
+      213: 8246336878678311438
+    second: Phalanx_21
+  - first:
+      213: 5495521021595765685
+    second: Phalanx_22
+  - first:
+      213: 412072911830399117
+    second: Phalanx_23
+  - first:
+      213: -3287051332990851259
+    second: Phalanx_24
+  - first:
+      213: 8152386410138118805
+    second: Phalanx_25
+  - first:
+      213: -3573338380918159886
+    second: Phalanx_26
+  - first:
+      213: -6499336403825764958
+    second: Phalanx_27
+  - first:
+      213: 4759413120124811967
+    second: Phalanx_28
+  - first:
+      213: 415679715800790876
+    second: Phalanx_29
+  - first:
+      213: 714219694773682770
+    second: Phalanx_30
+  - first:
+      213: 6791364567791279656
+    second: Phalanx_31
+  - first:
+      213: 7880058050621006873
+    second: Phalanx_32
+  - first:
+      213: 6084862648988610757
+    second: Phalanx_33
+  - first:
+      213: 7410938836131193747
+    second: Phalanx_34
+  - first:
+      213: 4651564967773333471
+    second: Phalanx_35
+  - first:
+      213: 7370143603793826338
+    second: Phalanx_36
+  - first:
+      213: 9080659877526805658
+    second: Phalanx_37
+  - first:
+      213: -1181225201035049670
+    second: Phalanx_38
+  - first:
+      213: 5394527564498138931
+    second: Phalanx_39
+  - first:
+      213: 3422821437939858383
+    second: Phalanx_40
+  - first:
+      213: -6833610116411094096
+    second: Phalanx_41
+  - first:
+      213: -5126051934434429170
+    second: Phalanx_42
+  - first:
+      213: 5264453013710853275
+    second: Phalanx_43
+  - first:
+      213: -5310251850400930200
+    second: Phalanx_44
+  - first:
+      213: 1870662969101428703
+    second: Phalanx_45
+  - first:
+      213: 4078491143937663694
+    second: Phalanx_46
+  - first:
+      213: -7846808087171257039
+    second: Phalanx_47
+  - first:
+      213: 4534912609783906299
+    second: Phalanx_48
+  - first:
+      213: -7463481317708071637
+    second: Phalanx_49
+  - first:
+      213: 1114800212778963002
+    second: Phalanx_50
+  - first:
+      213: 2612396026871867116
+    second: Phalanx_51
+  - first:
+      213: 576458801649083733
+    second: Phalanx_52
+  - first:
+      213: 3500447074530190060
+    second: Phalanx_53
+  - first:
+      213: 7254513706886499859
+    second: Phalanx_54
+  - first:
+      213: 7223020432673316843
+    second: Phalanx_55
+  - first:
+      213: 3200473470014527159
+    second: Phalanx_56
+  - first:
+      213: 5755768762223126828
+    second: Phalanx_57
+  - first:
+      213: -6216459751006163286
+    second: Phalanx_58
+  - first:
+      213: 686726950483227485
+    second: Phalanx_59
+  - first:
+      213: 795752375317164055
+    second: Phalanx_60
+  - first:
+      213: 6047890350719967304
+    second: Phalanx_61
+  - first:
+      213: -2324984555830799879
+    second: Phalanx_62
+  - first:
+      213: 2075943036150657506
+    second: Phalanx_63
+  - first:
+      213: 6341964676379758322
+    second: Phalanx_64
+  - first:
+      213: 4109340913053185950
+    second: Phalanx_65
+  - first:
+      213: 1355455005522977173
+    second: Phalanx_66
+  - first:
+      213: -4345904005316692379
+    second: Phalanx_67
+  - first:
+      213: -7223175566383322528
+    second: Phalanx_68
+  - first:
+      213: 1852499122196835124
+    second: Phalanx_69
+  - first:
+      213: 7056701713321290477
+    second: Phalanx_70
+  - first:
+      213: 1078939185973319147
+    second: Phalanx_71
+  - first:
+      213: -2580407614215483737
+    second: Phalanx_72
+  - first:
+      213: -5748791001733915846
+    second: Phalanx_73
+  - first:
+      213: -1599121615885570043
+    second: Phalanx_74
+  - first:
+      213: -7496525311650165722
+    second: Phalanx_75
+  - first:
+      213: -7716505572593029787
+    second: Phalanx_76
+  - first:
+      213: 8070309424210492728
+    second: Phalanx_77
+  - first:
+      213: 1802308722626549132
+    second: Phalanx_78
+  - first:
+      213: 8886837758693185120
+    second: Phalanx_79
+  - first:
+      213: -872324702601677623
+    second: Phalanx_80
+  - first:
+      213: 4632410220246395154
+    second: Phalanx_81
+  - first:
+      213: 7307337243643888058
+    second: Phalanx_82
+  - first:
+      213: -6730229042886919945
+    second: Phalanx_83
+  - first:
+      213: 7644803641827223918
+    second: Phalanx_84
+  - first:
+      213: -406132743021211263
+    second: Phalanx_85
+  - first:
+      213: 8212300743584747013
+    second: Phalanx_86
+  - first:
+      213: -4910045547176871815
+    second: Phalanx_87
+  - first:
+      213: 7860774916737974959
+    second: Phalanx_88
+  - first:
+      213: 5674673976015537192
+    second: Phalanx_89
+  - first:
+      213: 6658540576141217972
+    second: Phalanx_90
+  - first:
+      213: -459868343342588786
+    second: Phalanx_91
+  - first:
+      213: 3558807796206399850
+    second: Phalanx_92
+  - first:
+      213: 7168551446863280909
+    second: Phalanx_93
+  - first:
+      213: 7049893092467412516
+    second: Phalanx_94
+  - first:
+      213: 916374174802297297
+    second: Phalanx_95
+  - first:
+      213: -4356443382343837336
+    second: Phalanx_96
+  - first:
+      213: -1065729438165870937
+    second: Phalanx_97
+  - first:
+      213: 402052422971960606
+    second: Phalanx_98
+  - first:
+      213: -2463456395266464843
+    second: Phalanx_99
+  - first:
+      213: -6603057887596819045
+    second: Phalanx_100
+  - first:
+      213: 321862621277605135
+    second: Phalanx_101
+  - first:
+      213: -6316842547132538876
+    second: Phalanx_102
+  - first:
+      213: 6657914214848693943
+    second: Phalanx_103
+  - first:
+      213: 1859469912921265367
+    second: Phalanx_104
+  - first:
+      213: 8129069499649735068
+    second: Phalanx_105
+  - first:
+      213: 313366115856462662
+    second: Phalanx_106
+  - first:
+      213: 8878387355023449110
+    second: Phalanx_107
+  - first:
+      213: 3856934252263686293
+    second: Phalanx_108
+  - first:
+      213: -6728015299339011800
+    second: Phalanx_109
+  - first:
+      213: 1293802771754956215
+    second: Phalanx_110
+  - first:
+      213: -4006177620669499194
+    second: Phalanx_111
+  - first:
+      213: 6709092176800775120
+    second: Phalanx_112
+  - first:
+      213: 2032873822596389474
+    second: Phalanx_113
+  - first:
+      213: -3782055445901393117
+    second: Phalanx_114
+  - first:
+      213: -5035923986505988248
+    second: Phalanx_115
+  - first:
+      213: -3030415830426484076
+    second: Phalanx_116
+  - first:
+      213: 3080676935403754064
+    second: Phalanx_117
+  - first:
+      213: 5401406367913326921
+    second: Phalanx_118
+  - first:
+      213: -302928838777938793
+    second: Phalanx_119
+  - first:
+      213: 7159623585041840334
+    second: Phalanx_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Phalanx_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62003ff5601e67fc0800000000000000
+      internalID: -3497360643110797274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77623653e350cba40800000000000000
+      internalID: 5385185019170072183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_2
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3318dc76d75886e0800000000000000
+      internalID: -1835120269424323779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_3
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdf68bf956ee3090800000000000000
+      internalID: -8052745809545462276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_4
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4806e637d010a17a0800000000000000
+      internalID: -6405806362698293116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_5
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038242f1b904ecb90800000000000000
+      internalID: -7219762117641754576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_6
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1325a009f7083020800000000000000
+      internalID: 2321614373948564250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_7
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b4a7d5502dd16b0800000000000000
+      internalID: -5323868263997093034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_8
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1120
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d9744b2cc7569e0800000000000000
+      internalID: -1628758514534474359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df154171b3f5a7a0800000000000000
+      internalID: -6366414554783211562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_10
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f195e1ba167c5e90800000000000000
+      internalID: -7035618660833717775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_11
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43371392768139690800000000000000
+      internalID: -7596701315092090060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_12
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacedf9120fdf2bd0800000000000000
+      internalID: -2652656455378932562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_13
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7d221634b697620800000000000000
+      internalID: 2772364982759905262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_14
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826219adc842e2d00800000000000000
+      internalID: 949736758802720296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_15
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590f238d17a6b41b0800000000000000
+      internalID: -5671322268551941995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_16
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf92407eb57c8b20800000000000000
+      internalID: 3138012501158043585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_17
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 960
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e36b53acda6e32b0800000000000000
+      internalID: -5602923390536293404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1990b9ba333566ee0800000000000000
+      internalID: -1268234763670713967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_19
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367ffc61e238adee0800000000000000
+      internalID: -1235530913785317533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f089b946b0d8810800000000000000
+      internalID: 1769082755361541991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_21
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0203df33bfd07270800000000000000
+      internalID: 8246336878678311438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_22
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb48eba043044c40800000000000000
+      internalID: 5495521021595765685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_23
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88363b412af7b500800000000000000
+      internalID: 412072911830399117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_24
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5472b9a6a3c0262d0800000000000000
+      internalID: -3287051332990851259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_25
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a21003f38132170800000000000000
+      internalID: 8152386410138118805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_26
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 800
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f58a17cca3f86ec0800000000000000
+      internalID: -3573338380918159886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a55336c9f7bdc5a0800000000000000
+      internalID: -6499336403825764958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_28
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba7f5c2405dc0240800000000000000
+      internalID: 4759413120124811967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_29
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5734a8cf7ac4c500800000000000000
+      internalID: 415679715800790876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_30
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252c29e370b69e900800000000000000
+      internalID: 714219694773682770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_31
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e9f5b9716cf3e50800000000000000
+      internalID: 6791364567791279656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_32
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914e8b4fb079b5d60800000000000000
+      internalID: 7880058050621006873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_33
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0320c1756c17450800000000000000
+      internalID: 6084862648988610757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_34
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3932fbb4b91f8d660800000000000000
+      internalID: 7410938836131193747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_35
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 640
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7e7c171bdad8040800000000000000
+      internalID: 4651564967773333471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace5f604fdb6fa041a86eccb9ad100af
+      internalID: 2024766545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_37
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f0168dd93e2e041898129eb93e1aca
+      internalID: 713255573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_38
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2767bc272a6394e82ee58aa6a3ae9c
+      internalID: 719009995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_39
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95b360993e8bd9c49a3e3038cf50181d
+      internalID: -1229119193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_40
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6ebd96cd916bae498a86081eb267dac
+      internalID: -1225363107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_41
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 580a07c8ef5e6c2428ceb36f54a71025
+      internalID: -1421161672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_42
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0d6e8b5748ed74418c47a7e7d3727fa
+      internalID: -321323652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_43
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2319b65074accae4b8bc4c76c3134d81
+      internalID: -1110063930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_44
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 480
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9138b37ffecebd747b7891d2fd878a5b
+      internalID: 1208927438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c8b9c606533934b8131fb34dcfc47b
+      internalID: 1242597552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_46
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70addfbcb6634041be41cb79c6e4d1d
+      internalID: 1174944067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_47
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4325307520f8085488102d907d002e6e
+      internalID: 749747065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_48
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 141b42b9582033944b92ccc3268786c7
+      internalID: 1996752398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_49
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 978fc22e5ee5e784a9624fc2b5341588
+      internalID: -409290935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_50
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b46e9887aefb0d41a1ace01ffaed570
+      internalID: 974438997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_51
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc55c11c4d24c794dac08e126e6b09cc
+      internalID: -1384724761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_52
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f446d9c555e5dc4488d54c853d8c1c97
+      internalID: 1437440909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_53
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1e000b8e6e8c554ca313625e10bce01
+      internalID: -1509819616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfc7a63ef469bc04a92cbe1d6196db45
+      internalID: -1223353438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_55
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc92c0788002271448629b7418c4245c
+      internalID: -1029005298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_56
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d1492dd08e3d64d85b0691e306d5dc
+      internalID: 1179235381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_57
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27912427557f9d34fb4f885ed5b940dd
+      internalID: 668582753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_58
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ade8310fffcd9b4f9184441e3f3f73a
+      internalID: -938308571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_59
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5fdbd8bfe49e5146a198ea4cb0146e0
+      internalID: -1666250383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_60
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd1cbda8e9e189b45bc1a293e32472d3
+      internalID: 1507276360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_61
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f6f2d265d2f92948b71b9b763a03780
+      internalID: -408331623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_62
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36a392ac42268ba4a91d418cd0f2bec2
+      internalID: -729858252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 672b7f79f3a44f34bb3883de7d8cacd2
+      internalID: -1849713751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phalanx_64
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf8d0fb561358d44cac628c957ad79eb
+      internalID: -1433622768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ae09a53b56b7a5440bd12d0d04907344
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":160.0,"y":160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Phalanx_0: -3497360643110797274
+      Phalanx_1: 5385185019170072183
+      Phalanx_10: -7035618660833717775
+      Phalanx_11: -7596701315092090060
+      Phalanx_12: -2652656455378932562
+      Phalanx_13: 2772364982759905262
+      Phalanx_14: 949736758802720296
+      Phalanx_15: -5671322268551941995
+      Phalanx_16: 3138012501158043585
+      Phalanx_17: -5602923390536293404
+      Phalanx_18: -1268234763670713967
+      Phalanx_19: -1235530913785317533
+      Phalanx_2: -1835120269424323779
+      Phalanx_20: 1769082755361541991
+      Phalanx_21: 8246336878678311438
+      Phalanx_22: 5495521021595765685
+      Phalanx_23: 412072911830399117
+      Phalanx_24: -3287051332990851259
+      Phalanx_25: 8152386410138118805
+      Phalanx_26: -3573338380918159886
+      Phalanx_27: -6499336403825764958
+      Phalanx_28: 4759413120124811967
+      Phalanx_29: 415679715800790876
+      Phalanx_3: -8052745809545462276
+      Phalanx_30: 714219694773682770
+      Phalanx_31: 6791364567791279656
+      Phalanx_32: 7880058050621006873
+      Phalanx_33: 6084862648988610757
+      Phalanx_34: 7410938836131193747
+      Phalanx_35: 4651564967773333471
+      Phalanx_36: 2024766545
+      Phalanx_37: 713255573
+      Phalanx_38: 719009995
+      Phalanx_39: -1229119193
+      Phalanx_4: -6405806362698293116
+      Phalanx_40: -1225363107
+      Phalanx_41: -1421161672
+      Phalanx_42: -321323652
+      Phalanx_43: -1110063930
+      Phalanx_44: 1208927438
+      Phalanx_45: 1242597552
+      Phalanx_46: 1174944067
+      Phalanx_47: 749747065
+      Phalanx_48: 1996752398
+      Phalanx_49: -409290935
+      Phalanx_5: -7219762117641754576
+      Phalanx_50: 974438997
+      Phalanx_51: -1384724761
+      Phalanx_52: 1437440909
+      Phalanx_53: -1509819616
+      Phalanx_54: -1223353438
+      Phalanx_55: -1029005298
+      Phalanx_56: 1179235381
+      Phalanx_57: 668582753
+      Phalanx_58: -938308571
+      Phalanx_59: -1666250383
+      Phalanx_6: 2321614373948564250
+      Phalanx_60: 1507276360
+      Phalanx_61: -408331623
+      Phalanx_62: -729858252
+      Phalanx_63: -1849713751
+      Phalanx_64: -1433622768
+      Phalanx_7: -5323868263997093034
+      Phalanx_8: -1628758514534474359
+      Phalanx_9: -6366414554783211562
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

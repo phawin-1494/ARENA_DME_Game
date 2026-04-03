@@ -1,0 +1,1307 @@
+fileFormatVersion: 2
+guid: 62bc56d29a5df374691b228e2c8c9ba8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2011794439148450459
+    second: BanditMelee_1-Sheet_0
+  - first:
+      213: 8942765544466799697
+    second: BanditMelee_1-Sheet_1
+  - first:
+      213: 6199202761727301204
+    second: BanditMelee_1-Sheet_2
+  - first:
+      213: 1622371429796950609
+    second: BanditMelee_1-Sheet_3
+  - first:
+      213: -8327395706763173083
+    second: BanditMelee_1-Sheet_4
+  - first:
+      213: 134040571760655874
+    second: BanditMelee_1-Sheet_5
+  - first:
+      213: 568821417116560777
+    second: BanditMelee_1-Sheet_6
+  - first:
+      213: -5951388544006047205
+    second: BanditMelee_1-Sheet_7
+  - first:
+      213: -5234726036026712748
+    second: BanditMelee_1-Sheet_8
+  - first:
+      213: -3837085423193484054
+    second: BanditMelee_1-Sheet_9
+  - first:
+      213: 8008125307646628941
+    second: BanditMelee_1-Sheet_10
+  - first:
+      213: 4511487450550497370
+    second: BanditMelee_1-Sheet_11
+  - first:
+      213: 5143576099897622642
+    second: BanditMelee_1-Sheet_12
+  - first:
+      213: 1559596814205859421
+    second: BanditMelee_1-Sheet_13
+  - first:
+      213: -3111886356424609676
+    second: BanditMelee_1-Sheet_14
+  - first:
+      213: -1255494379161888820
+    second: BanditMelee_1-Sheet_15
+  - first:
+      213: -539285530915695718
+    second: BanditMelee_1-Sheet_16
+  - first:
+      213: 5082053262915093071
+    second: BanditMelee_1-Sheet_17
+  - first:
+      213: -386771023709015493
+    second: BanditMelee_1-Sheet_18
+  - first:
+      213: 160759713675586216
+    second: BanditMelee_1-Sheet_19
+  - first:
+      213: -3736802419984438240
+    second: BanditMelee_1-Sheet_20
+  - first:
+      213: 2596624204202394442
+    second: BanditMelee_1-Sheet_21
+  - first:
+      213: 7281385871143273842
+    second: BanditMelee_1-Sheet_22
+  - first:
+      213: -2973532715477219303
+    second: BanditMelee_1-Sheet_23
+  - first:
+      213: 1030422924854081288
+    second: BanditMelee_1-Sheet_24
+  - first:
+      213: -8505135954913877742
+    second: BanditMelee_1-Sheet_25
+  - first:
+      213: 9219246645153923056
+    second: BanditMelee_1-Sheet_26
+  - first:
+      213: -6724639314897271114
+    second: BanditMelee_1-Sheet_27
+  - first:
+      213: -3204243029790260317
+    second: BanditMelee_1-Sheet_28
+  - first:
+      213: 7250514881280221986
+    second: BanditMelee_1-Sheet_29
+  - first:
+      213: -5805579865300191421
+    second: BanditMelee_1-Sheet_30
+  - first:
+      213: 1589139949792249358
+    second: BanditMelee_1-Sheet_31
+  - first:
+      213: 5282546497167441738
+    second: BanditMelee_1-Sheet_32
+  - first:
+      213: 5818152713062281773
+    second: BanditMelee_1-Sheet_33
+  - first:
+      213: -2963007116653548988
+    second: BanditMelee_1-Sheet_34
+  - first:
+      213: 3039607990515276423
+    second: BanditMelee_1-Sheet_35
+  - first:
+      213: 3547578886152620578
+    second: BanditMelee_1-Sheet_36
+  - first:
+      213: 5091513458193623609
+    second: BanditMelee_1-Sheet_37
+  - first:
+      213: 8357204550998821815
+    second: BanditMelee_1-Sheet_38
+  - first:
+      213: -6365764188412546914
+    second: BanditMelee_1-Sheet_39
+  - first:
+      213: 5590196426694479405
+    second: BanditMelee_1-Sheet_40
+  - first:
+      213: -2412502113738546237
+    second: BanditMelee_1-Sheet_41
+  - first:
+      213: 5584143747802886206
+    second: BanditMelee_1-Sheet_42
+  - first:
+      213: 6739283513603977348
+    second: BanditMelee_1-Sheet_43
+  - first:
+      213: 5045363777103259302
+    second: BanditMelee_1-Sheet_44
+  - first:
+      213: 1496038674286152263
+    second: BanditMelee_1-Sheet_45
+  - first:
+      213: 3570975087895754208
+    second: BanditMelee_1-Sheet_46
+  - first:
+      213: -4226373278531309819
+    second: BanditMelee_1-Sheet_47
+  - first:
+      213: -7278050448774590409
+    second: BanditMelee_1-Sheet_48
+  - first:
+      213: -230290903666414898
+    second: BanditMelee_1-Sheet_49
+  - first:
+      213: -5151462735844372062
+    second: BanditMelee_1-Sheet_50
+  - first:
+      213: -680447694664513767
+    second: BanditMelee_1-Sheet_51
+  - first:
+      213: 8544014604122708556
+    second: BanditMelee_1-Sheet_52
+  - first:
+      213: 4835105416203600201
+    second: BanditMelee_1-Sheet_53
+  - first:
+      213: -6198847067005632593
+    second: BanditMelee_1-Sheet_54
+  - first:
+      213: 7670563839813090840
+    second: BanditMelee_1-Sheet_55
+  - first:
+      213: -699773698819404475
+    second: BanditMelee_1-Sheet_56
+  - first:
+      213: 4555569407069526410
+    second: BanditMelee_1-Sheet_57
+  - first:
+      213: 2046753271238998162
+    second: BanditMelee_1-Sheet_58
+  - first:
+      213: 41558744396704174
+    second: BanditMelee_1-Sheet_59
+  - first:
+      213: 7158978317272025132
+    second: BanditMelee_1-Sheet_60
+  - first:
+      213: 6394406270505447101
+    second: BanditMelee_1-Sheet_61
+  - first:
+      213: 2626926270428324325
+    second: BanditMelee_1-Sheet_62
+  - first:
+      213: 98673435048277788
+    second: BanditMelee_1-Sheet_63
+  - first:
+      213: -4021074568392834352
+    second: BanditMelee_1-Sheet_64
+  - first:
+      213: 1192485365128607520
+    second: BanditMelee_1-Sheet_65
+  - first:
+      213: -7588388760907376731
+    second: BanditMelee_1-Sheet_66
+  - first:
+      213: -4516697807260400731
+    second: BanditMelee_1-Sheet_67
+  - first:
+      213: 8750220619399267178
+    second: BanditMelee_1-Sheet_68
+  - first:
+      213: -8792039412919291746
+    second: BanditMelee_1-Sheet_69
+  - first:
+      213: 646715664934127024
+    second: BanditMelee_1-Sheet_70
+  - first:
+      213: -2844121870027567954
+    second: BanditMelee_1-Sheet_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d4375dd9ba414e0800000000000000
+      internalID: -2011794439148450459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cdb83c1e51b1c70800000000000000
+      internalID: 8942765544466799697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4565067211ef70650800000000000000
+      internalID: 6199202761727301204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1523ace3832d38610800000000000000
+      internalID: 1622371429796950609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523a442a9b52f6c80800000000000000
+      internalID: -8327395706763173083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20eb84990353cd100800000000000000
+      internalID: 134040571760655874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98deddba01cd4e700800000000000000
+      internalID: 568821417116560777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ab03aa6ab686da0800000000000000
+      internalID: -5951388544006047205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d932ea7648a57b0800000000000000
+      internalID: -5234726036026712748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae419b9232fefbac0800000000000000
+      internalID: -3837085423193484054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44d717d983922f60800000000000000
+      internalID: 8008125307646628941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50f1b2fee50c9e30800000000000000
+      internalID: 4511487450550497370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27046950637a16740800000000000000
+      internalID: 5143576099897622642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5632971a0dc4a510800000000000000
+      internalID: 1559596814205859421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4703de7a8db50d4d0800000000000000
+      internalID: -3111886356424609676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc75e889386939ee0800000000000000
+      internalID: -1255494379161888820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a931349baa21488f0800000000000000
+      internalID: -539285530915695718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f424ba94484178640800000000000000
+      internalID: 5082053262915093071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32f86a9dc9e1aaf0800000000000000
+      internalID: -386771023709015493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aaa3db9b122b3200800000000000000
+      internalID: 160759713675586216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ce1095ff5342cc0800000000000000
+      internalID: -3736802419984438240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a434aaac4ff090420800000000000000
+      internalID: 2596624204202394442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2750b021fddac0560800000000000000
+      internalID: 7281385871143273842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9184afdefb3ebb6d0800000000000000
+      internalID: -2973532715477219303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807b854d03ccc4e00800000000000000
+      internalID: 1030422924854081288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211a4f049efa7f980800000000000000
+      internalID: -8505135954913877742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff7c156af751ff70800000000000000
+      internalID: 9219246645153923056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b60ce8fb284da2a0800000000000000
+      internalID: -6724639314897271114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a38453f0fd3883d0800000000000000
+      internalID: -3204243029790260317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2232461aed00f9460800000000000000
+      internalID: 7250514881280221986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3473f9d2fdf6e6fa0800000000000000
+      internalID: -5805579865300191421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06cfbd5d52cd0610800000000000000
+      internalID: 1589139949792249358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f36211d006f4940800000000000000
+      internalID: 5282546497167441738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d227d0f011b3eb050800000000000000
+      internalID: 5818152713062281773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a29e0e9b841e6d0800000000000000
+      internalID: -2963007116653548988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a1a13ec5bde2a20800000000000000
+      internalID: 3039607990515276423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a8dc973388b3130800000000000000
+      internalID: 3547578886152620578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a60c4a380b8a640800000000000000
+      internalID: 5091513458193623609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb0091c241caf370800000000000000
+      internalID: 8357204550998821815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BanditMelee_1-Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9074c9a23348a7a0800000000000000
+      internalID: -6365764188412546914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 738905a47073f46479d97c7433b13643
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":110.0,"y":110.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      BanditMelee_1-Sheet_0: -2011794439148450459
+      BanditMelee_1-Sheet_1: 8942765544466799697
+      BanditMelee_1-Sheet_10: 8008125307646628941
+      BanditMelee_1-Sheet_11: 4511487450550497370
+      BanditMelee_1-Sheet_12: 5143576099897622642
+      BanditMelee_1-Sheet_13: 1559596814205859421
+      BanditMelee_1-Sheet_14: -3111886356424609676
+      BanditMelee_1-Sheet_15: -1255494379161888820
+      BanditMelee_1-Sheet_16: -539285530915695718
+      BanditMelee_1-Sheet_17: 5082053262915093071
+      BanditMelee_1-Sheet_18: -386771023709015493
+      BanditMelee_1-Sheet_19: 160759713675586216
+      BanditMelee_1-Sheet_2: 6199202761727301204
+      BanditMelee_1-Sheet_20: -3736802419984438240
+      BanditMelee_1-Sheet_21: 2596624204202394442
+      BanditMelee_1-Sheet_22: 7281385871143273842
+      BanditMelee_1-Sheet_23: -2973532715477219303
+      BanditMelee_1-Sheet_24: 1030422924854081288
+      BanditMelee_1-Sheet_25: -8505135954913877742
+      BanditMelee_1-Sheet_26: 9219246645153923056
+      BanditMelee_1-Sheet_27: -6724639314897271114
+      BanditMelee_1-Sheet_28: -3204243029790260317
+      BanditMelee_1-Sheet_29: 7250514881280221986
+      BanditMelee_1-Sheet_3: 1622371429796950609
+      BanditMelee_1-Sheet_30: -5805579865300191421
+      BanditMelee_1-Sheet_31: 1589139949792249358
+      BanditMelee_1-Sheet_32: 5282546497167441738
+      BanditMelee_1-Sheet_33: 5818152713062281773
+      BanditMelee_1-Sheet_34: -2963007116653548988
+      BanditMelee_1-Sheet_35: 3039607990515276423
+      BanditMelee_1-Sheet_36: 3547578886152620578
+      BanditMelee_1-Sheet_37: 5091513458193623609
+      BanditMelee_1-Sheet_38: 8357204550998821815
+      BanditMelee_1-Sheet_39: -6365764188412546914
+      BanditMelee_1-Sheet_4: -8327395706763173083
+      BanditMelee_1-Sheet_5: 134040571760655874
+      BanditMelee_1-Sheet_6: 568821417116560777
+      BanditMelee_1-Sheet_7: -5951388544006047205
+      BanditMelee_1-Sheet_8: -5234726036026712748
+      BanditMelee_1-Sheet_9: -3837085423193484054
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

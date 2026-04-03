@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NavMeshPlus", "NavMeshPlus.csproj", "{CE212346-B494-EC2D-F4C9-B91320F7EB2D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{B8C6099D-62AF-0BA6-037D-5E944C305478}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NavMeshPlusEditor", "NavMeshPlusEditor.csproj", "{77AFAC15-218D-55FC-98CA-FF994AACBADA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE212346-B494-EC2D-F4C9-B91320F7EB2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE212346-B494-EC2D-F4C9-B91320F7EB2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE212346-B494-EC2D-F4C9-B91320F7EB2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE212346-B494-EC2D-F4C9-B91320F7EB2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8C6099D-62AF-0BA6-037D-5E944C305478}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8C6099D-62AF-0BA6-037D-5E944C305478}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8C6099D-62AF-0BA6-037D-5E944C305478}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8C6099D-62AF-0BA6-037D-5E944C305478}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77AFAC15-218D-55FC-98CA-FF994AACBADA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77AFAC15-218D-55FC-98CA-FF994AACBADA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77AFAC15-218D-55FC-98CA-FF994AACBADA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77AFAC15-218D-55FC-98CA-FF994AACBADA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,1114 @@
+fileFormatVersion: 2
+guid: 8c6fc929bcf97ff49997cb39b452b336
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6560793803442707067
+    second: GenericKnight-Sheet_Dash_0
+  - first:
+      213: 6822592045167021072
+    second: GenericKnight-Sheet_Dash_1
+  - first:
+      213: -805300109808307239
+    second: GenericKnight-Sheet_Dash_2
+  - first:
+      213: -5145299975616344829
+    second: GenericKnight-Sheet_Dash_3
+  - first:
+      213: 7504300917150838778
+    second: GenericKnight-Sheet_Dash_4
+  - first:
+      213: -6117207028171486280
+    second: GenericKnight-Sheet_Dash_5
+  - first:
+      213: -5975316457616662062
+    second: GenericKnight-Sheet_Dash_6
+  - first:
+      213: -8991553953530899232
+    second: GenericKnight-Sheet_Dash_7
+  - first:
+      213: -3033405655424647576
+    second: GenericKnight-Sheet_Dash_8
+  - first:
+      213: 3545556836315685437
+    second: GenericKnight-Sheet_Dash_9
+  - first:
+      213: -5610278661308141985
+    second: GenericKnight-Sheet_Dash_10
+  - first:
+      213: -9078685496669497863
+    second: GenericKnight-Sheet_Dash_11
+  - first:
+      213: 5915418252249064056
+    second: GenericKnight-Sheet_Dash_12
+  - first:
+      213: -7631755946393930492
+    second: GenericKnight-Sheet_Dash_13
+  - first:
+      213: 317497384778710873
+    second: GenericKnight-Sheet_Dash_14
+  - first:
+      213: -4098528533345574220
+    second: GenericKnight-Sheet_Dash_15
+  - first:
+      213: -3413627393547606855
+    second: GenericKnight-Sheet_Dash_16
+  - first:
+      213: 2118270712265769289
+    second: GenericKnight-Sheet_Dash_17
+  - first:
+      213: -843901122019653935
+    second: GenericKnight-Sheet_Dash_18
+  - first:
+      213: -2330928377413697470
+    second: GenericKnight-Sheet_Dash_19
+  - first:
+      213: 8445421018489067582
+    second: GenericKnight-Sheet_Dash_20
+  - first:
+      213: 3243746245451796225
+    second: GenericKnight-Sheet_Dash_21
+  - first:
+      213: 1117285183689117556
+    second: GenericKnight-Sheet_Dash_22
+  - first:
+      213: -8358470352818989133
+    second: GenericKnight-Sheet_Dash_23
+  - first:
+      213: 2346196311310070571
+    second: GenericKnight-Sheet_Dash_24
+  - first:
+      213: 981298130688758992
+    second: GenericKnight-Sheet_Dash_25
+  - first:
+      213: -3716176839065877648
+    second: GenericKnight-Sheet_Dash_26
+  - first:
+      213: -7398404554928614749
+    second: GenericKnight-Sheet_Dash_27
+  - first:
+      213: -7630764840531464312
+    second: GenericKnight-Sheet_Dash_28
+  - first:
+      213: 486771904881808255
+    second: GenericKnight-Sheet_Dash_29
+  - first:
+      213: 6252626371944892950
+    second: GenericKnight-Sheet_Dash_30
+  - first:
+      213: 7275416763806699519
+    second: GenericKnight-Sheet_Dash_31
+  - first:
+      213: 7543550718742619119
+    second: GenericKnight-Sheet_Dash_32
+  - first:
+      213: -8018557120687131055
+    second: GenericKnight-Sheet_Dash_33
+  - first:
+      213: 2933645369707218524
+    second: GenericKnight-Sheet_Dash_34
+  - first:
+      213: 445505304967947667
+    second: GenericKnight-Sheet_Dash_35
+  - first:
+      213: 7642744443709282594
+    second: GenericKnight-Sheet_Dash_36
+  - first:
+      213: -2516696729939104548
+    second: GenericKnight-Sheet_Dash_37
+  - first:
+      213: -833608716451746095
+    second: GenericKnight-Sheet_Dash_38
+  - first:
+      213: -5697561958751153306
+    second: GenericKnight-Sheet_Dash_39
+  - first:
+      213: -3771919816139751112
+    second: GenericKnight-Sheet_Dash_40
+  - first:
+      213: -1504456650936861089
+    second: GenericKnight-Sheet_Dash_41
+  - first:
+      213: -4329959255915943072
+    second: GenericKnight-Sheet_Dash_42
+  - first:
+      213: 3730294545141868803
+    second: GenericKnight-Sheet_Dash_43
+  - first:
+      213: 4381586485606863335
+    second: GenericKnight-Sheet_Dash_44
+  - first:
+      213: -3822622651790377882
+    second: GenericKnight-Sheet_Dash_45
+  - first:
+      213: 2573770228425011430
+    second: GenericKnight-Sheet_Dash_46
+  - first:
+      213: -7563941969290514976
+    second: GenericKnight-Sheet_Dash_47
+  - first:
+      213: -4663034488365789994
+    second: GenericKnight-Sheet_Dash_48
+  - first:
+      213: 85535156007336963
+    second: GenericKnight-Sheet_Dash_49
+  - first:
+      213: 2993092413839293037
+    second: GenericKnight-Sheet_Dash_50
+  - first:
+      213: -8761962328160508475
+    second: GenericKnight-Sheet_Dash_51
+  - first:
+      213: 603826932951970588
+    second: GenericKnight-Sheet_Dash_52
+  - first:
+      213: 5084427752369138814
+    second: GenericKnight-Sheet_Dash_53
+  - first:
+      213: -7407237836395378690
+    second: GenericKnight-Sheet_Dash_54
+  - first:
+      213: -3331289171540619950
+    second: GenericKnight-Sheet_Dash_55
+  - first:
+      213: 3939325115664556415
+    second: GenericKnight-Sheet_Dash_56
+  - first:
+      213: 3086439764725457530
+    second: GenericKnight-Sheet_Dash_57
+  - first:
+      213: 2278042750901375943
+    second: GenericKnight-Sheet_Dash_58
+  - first:
+      213: 4758223610822006216
+    second: GenericKnight-Sheet_Dash_59
+  - first:
+      213: -7714371242508756500
+    second: GenericKnight-Sheet_Dash_60
+  - first:
+      213: -7920054617199453628
+    second: GenericKnight-Sheet_Dash_61
+  - first:
+      213: -7543982792381225948
+    second: GenericKnight-Sheet_Dash_62
+  - first:
+      213: -3532028338669825523
+    second: GenericKnight-Sheet_Dash_63
+  - first:
+      213: 8118325670397834382
+    second: GenericKnight-Sheet_Dash_64
+  - first:
+      213: -2491696741122514942
+    second: GenericKnight-Sheet_Dash_65
+  - first:
+      213: 7860164128645701358
+    second: GenericKnight-Sheet_Dash_66
+  - first:
+      213: 4278319581838871167
+    second: GenericKnight-Sheet_Dash_67
+  - first:
+      213: -8872009695387391234
+    second: GenericKnight-Sheet_Dash_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585a63ddbc063f4a0800000000000000
+      internalID: -6560793803442707067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c06934157beae50800000000000000
+      internalID: 6822592045167021072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_2
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3fa4911dff2d4f0800000000000000
+      internalID: -805300109808307239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_3
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30dcf82eee83898b0800000000000000
+      internalID: -5145299975616344829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_4
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affe966bce1a42860800000000000000
+      internalID: 7504300917150838778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_5
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 550
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbc0544e905b1ba0800000000000000
+      internalID: -6117207028171486280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1a6332759631da0800000000000000
+      internalID: -5975316457616662062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_7
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4180d8155973380800000000000000
+      internalID: -8991553953530899232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_8
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eb0c8c0ad27e5d0800000000000000
+      internalID: -3033405655424647576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_9
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32ed8f4829543130800000000000000
+      internalID: 3545556836315685437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_10
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e26c538494422b0800000000000000
+      internalID: -5610278661308141985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_11
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 440
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5168744a7020280800000000000000
+      internalID: -9078685496669497863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872ea272f89c71250800000000000000
+      internalID: 5915418252249064056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_13
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405f6bac66e861690800000000000000
+      internalID: -7631755946393930492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_14
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fb9d4703af76400800000000000000
+      internalID: 317497384778710873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_15
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2622c830a1f17c0800000000000000
+      internalID: -4098528533345574220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_16
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b46d04c8fb50a0d0800000000000000
+      internalID: -3413627393547606855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_17
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 330
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94107be5dfb956d10800000000000000
+      internalID: 2118270712265769289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d60774966cd944f0800000000000000
+      internalID: -843901122019653935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_19
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24001639df0e6afd0800000000000000
+      internalID: -2330928377413697470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_20
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3898a9aba9243570800000000000000
+      internalID: 8445421018489067582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_21
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f49ad260a140d20800000000000000
+      internalID: 3243746245451796225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_22
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fc89674f4618f00800000000000000
+      internalID: 1117285183689117556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_23
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 220
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7179acf7fb00c80800000000000000
+      internalID: -8358470352818989133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23f7fc4d1d5f8020800000000000000
+      internalID: 2346196311310070571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4557263754e9d00800000000000000
+      internalID: 981298130688758992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_26
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073c1f0aadc7d6cc0800000000000000
+      internalID: -3716176839065877648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_27
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a219d67146935990800000000000000
+      internalID: -7398404554928614749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_28
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fe49b9ec31a1690800000000000000
+      internalID: -7630764840531464312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_29
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 110
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73de1de77c51c600800000000000000
+      internalID: 486771904881808255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ac305be8ac5c650800000000000000
+      internalID: 6252626371944892950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GenericKnight-Sheet_Dash_31
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffce97fff877f460800000000000000
+      internalID: 7275416763806699519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9f8271d4b32b54a4ebf650af4b77d080
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":110.0,"y":110.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GenericKnight-Sheet_Dash_0: -6560793803442707067
+      GenericKnight-Sheet_Dash_1: 6822592045167021072
+      GenericKnight-Sheet_Dash_10: -5610278661308141985
+      GenericKnight-Sheet_Dash_11: -9078685496669497863
+      GenericKnight-Sheet_Dash_12: 5915418252249064056
+      GenericKnight-Sheet_Dash_13: -7631755946393930492
+      GenericKnight-Sheet_Dash_14: 317497384778710873
+      GenericKnight-Sheet_Dash_15: -4098528533345574220
+      GenericKnight-Sheet_Dash_16: -3413627393547606855
+      GenericKnight-Sheet_Dash_17: 2118270712265769289
+      GenericKnight-Sheet_Dash_18: -843901122019653935
+      GenericKnight-Sheet_Dash_19: -2330928377413697470
+      GenericKnight-Sheet_Dash_2: -805300109808307239
+      GenericKnight-Sheet_Dash_20: 8445421018489067582
+      GenericKnight-Sheet_Dash_21: 3243746245451796225
+      GenericKnight-Sheet_Dash_22: 1117285183689117556
+      GenericKnight-Sheet_Dash_23: -8358470352818989133
+      GenericKnight-Sheet_Dash_24: 2346196311310070571
+      GenericKnight-Sheet_Dash_25: 981298130688758992
+      GenericKnight-Sheet_Dash_26: -3716176839065877648
+      GenericKnight-Sheet_Dash_27: -7398404554928614749
+      GenericKnight-Sheet_Dash_28: -7630764840531464312
+      GenericKnight-Sheet_Dash_29: 486771904881808255
+      GenericKnight-Sheet_Dash_3: -5145299975616344829
+      GenericKnight-Sheet_Dash_30: 6252626371944892950
+      GenericKnight-Sheet_Dash_31: 7275416763806699519
+      GenericKnight-Sheet_Dash_4: 7504300917150838778
+      GenericKnight-Sheet_Dash_5: -6117207028171486280
+      GenericKnight-Sheet_Dash_6: -5975316457616662062
+      GenericKnight-Sheet_Dash_7: -8991553953530899232
+      GenericKnight-Sheet_Dash_8: -3033405655424647576
+      GenericKnight-Sheet_Dash_9: 3545556836315685437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
